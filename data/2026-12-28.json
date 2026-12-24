@@ -1,0 +1,394 @@
+{
+  "id": "2026-12-28",
+  "label": "2026.12.28 — 2027.01.03",
+  "start": "2026-12-28",
+  "end": "2027-01-03",
+  "notice": "网站功能测试版 · 仅选取 12 个已查到的节目，不是完整周报。尚未逐一覆盖所有影院、舞台及小众场馆；示意封面并非官方海报。",
+  "coverage": {
+    "summary": "测试数据只用于验证网站功能；正式周报须扩大检索并核对信息。",
+    "notes": [
+      "西雅图及周边：以 Redmond 出发约一小时车程为参考，包含 Edmonds、Federal Way 等。",
+      "大温哥华：Vancouver 与周边 Burnaby、Richmond、Surrey、North Vancouver 等，独立呈现。",
+      "正式周报逐项收录商业和独立音乐演出、话剧和音乐剧；院线电影排除印度电影，优先核查 SIFF 与 VIFF。",
+      "节目图像如无可核实、可使用的海报，则显示类型示意。场次缺失不会自行推断。"
+    ]
+  },
+  "events": [
+    {
+      "id": "high-on-fire",
+      "city": "seattle",
+      "category": "music",
+      "title": "High On Fire",
+      "titleZh": "High On Fire",
+      "venue": "The Showbox",
+      "cityName": "Seattle",
+      "start": "2027-01-01",
+      "description": "重型金属三人组，以沉重的吉他音墙和强烈现场冲击力著称；本场还有 ZEKE。",
+      "ticketUrl": "https://www.axs.com/events/1612168/high-on-fire-tickets",
+      "sourceUrl": "https://www.showboxpresents.com/events/detail/1612168",
+      "sourceName": "场馆官网",
+      "tags": [
+        "重金属",
+        "Live house"
+      ],
+      "type": "乐队现场",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "song": {
+        "title": "Electric Messiah",
+        "url": "https://open.spotify.com/search/High%20On%20Fire%20Electric%20Messiah"
+      }
+    },
+    {
+      "id": "fisher",
+      "city": "seattle",
+      "category": "music",
+      "title": "FISHER",
+      "titleZh": "FISHER",
+      "venue": "WAMU Theater",
+      "cityName": "Seattle",
+      "start": "2027-01-01",
+      "description": "元旦电子舞曲演出，以 tech house 舞池音乐为主要特色。",
+      "ticketUrl": "https://www.wamutheater.com/",
+      "sourceUrl": "https://www.wamutheater.com/",
+      "sourceName": "场馆官网",
+      "tags": [
+        "电子音乐",
+        "Tech house",
+        "18+"
+      ],
+      "type": "电子音乐",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "song": {
+        "title": "Losing It",
+        "url": "https://open.spotify.com/search/FISHER%20Losing%20It"
+      }
+    },
+    {
+      "id": "beauty-beast",
+      "city": "seattle",
+      "category": "stage",
+      "title": "Disney’s Beauty and the Beast",
+      "titleZh": "美女与野兽",
+      "venue": "The Paramount Theatre",
+      "cityName": "Seattle",
+      "start": "2026-12-28",
+      "description": "迪士尼经典故事的舞台音乐剧版本，贝儿与受到诅咒的王子相遇，适合亲子观演；官方推荐六岁以上。",
+      "ticketUrl": "https://seattle.broadway.com/shows/disneys-beauty-and-the-beast/",
+      "sourceUrl": "https://seattle.broadway.com/shows/disneys-beauty-and-the-beast/",
+      "sourceName": "Broadway 官方",
+      "end": "2027-01-03",
+      "type": "音乐剧",
+      "tags": [
+        "百老汇",
+        "家庭",
+        "6+"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "19:30"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "13:00",
+            "19:30"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "19:30"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "times": [
+            "13:00"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "times": [
+            "14:00",
+            "19:30"
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "times": [
+            "13:00",
+            "18:30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jumanji",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "Jumanji: Open World",
+      "titleZh": "勇敢者游戏：开放世界（暂译）",
+      "venue": "Regal Bella Bottega",
+      "cityName": "Redmond",
+      "start": "2026-12-28",
+      "description": "冒险喜剧系列续作。此处仅列出目前核查到的 12 月 28 日排片，其他日期及影厅须另行确认。",
+      "ticketUrl": "https://www.regmovies.com/",
+      "sourceUrl": "https://www.bigscreen.com/Marquee.php?showdate=2026-12-28&theater=853",
+      "sourceName": "BigScreen 排片",
+      "type": "院线电影",
+      "tags": [
+        "冒险",
+        "PG-13",
+        "121 分钟"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "10:00",
+            "13:00",
+            "16:10",
+            "19:10",
+            "10:10（3D）"
+          ]
+        }
+      ],
+      "verification": "第三方排片，订票前请核对影院官网。"
+    },
+    {
+      "id": "mr-irrelevant",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "Mr. Irrelevant",
+      "titleZh": "无名之辈（暂译）",
+      "venue": "Regal Bella Bottega",
+      "cityName": "Redmond",
+      "start": "2026-12-28",
+      "description": "本期排片样例。已查到 Redmond Regal 的周一时间；完整故事介绍和其他影院待正式周报补齐。",
+      "ticketUrl": "https://www.regmovies.com/",
+      "sourceUrl": "https://www.bigscreen.com/Marquee.php?showdate=2026-12-28&theater=853",
+      "sourceName": "BigScreen 排片",
+      "type": "院线电影",
+      "tags": [
+        "PG-13",
+        "125 分钟"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "09:30",
+            "12:50",
+            "16:00",
+            "19:20",
+            "22:30"
+          ]
+        }
+      ],
+      "verification": "第三方排片，订票前请核对影院官网。"
+    },
+    {
+      "id": "dune",
+      "city": "seattle",
+      "category": "arthouse",
+      "title": "Dune: Part Three",
+      "titleZh": "沙丘3",
+      "venue": "SIFF Cinema Downtown",
+      "cityName": "Seattle",
+      "start": "2026-12-28",
+      "description": "丹尼斯·维伦纽瓦执导的科幻续篇，保罗掌权之后必须面对帝国的政治阴谋与个人命运。SIFF Downtown 放映。",
+      "ticketUrl": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+      "sourceUrl": "https://www.bigscreen.com/Marquee.php?showdate=2026-12-28&sort=name&theater=5881&view=sched",
+      "sourceName": "BigScreen 排片",
+      "type": "SIFF 放映",
+      "tags": [
+        "科幻",
+        "SIFF"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "15:50",
+            "19:30"
+          ]
+        }
+      ],
+      "verification": "第三方场次与旧页面时间略有差异，以 SIFF 购票页为准。"
+    },
+    {
+      "id": "ian-asher",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Ian Asher",
+      "titleZh": "Ian Asher",
+      "venue": "PNE Forum",
+      "cityName": "Vancouver",
+      "start": "2026-12-29",
+      "description": "以 house 节拍和流行旋律见长的 DJ，PNE Forum 大型现场演出。",
+      "ticketUrl": "https://ticketleader.evenue.net/event/FOR26/GA1229IAN",
+      "sourceUrl": "https://www.ticketleader.ca/events/detail/ianasher",
+      "sourceName": "官方票务",
+      "type": "电子音乐",
+      "tags": [
+        "House",
+        "全年龄",
+        "VIP 19+"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "times": [
+            "18:30"
+          ]
+        }
+      ],
+      "song": {
+        "title": "Makeba (Ian Asher Remix)",
+        "url": "https://open.spotify.com/search/Jain%20Makeba%20Ian%20Asher%20Remix"
+      }
+    },
+    {
+      "id": "42nd-street",
+      "city": "vancouver",
+      "category": "stage",
+      "title": "42nd Street",
+      "titleZh": "第四十二街",
+      "venue": "Gateway Theatre",
+      "cityName": "Richmond",
+      "start": "2026-12-28",
+      "description": "经典百老汇音乐剧：年轻演员佩吉前往纽约追逐舞台梦想，充满踢踏舞与黄金时代的歌舞风格。",
+      "ticketUrl": "https://www.gatewaytheatre.com/events/42nd-street/",
+      "sourceUrl": "https://www.gatewaytheatre.com/events/42nd-street/",
+      "sourceName": "剧院官网",
+      "end": "2027-01-02",
+      "type": "音乐剧",
+      "tags": [
+        "百老汇",
+        "踢踏舞",
+        "6+"
+      ],
+      "verification": "演出期覆盖本周，具体演出日和时段以购票页为准。"
+    },
+    {
+      "id": "hercules",
+      "city": "vancouver",
+      "category": "stage",
+      "title": "East Van Panto: Hercules",
+      "titleZh": "东温哥华滑稽剧：赫拉克勒斯（暂译）",
+      "venue": "York Theatre",
+      "cityName": "Vancouver",
+      "start": "2026-12-28",
+      "description": "把古希腊神话重新搬进温哥华本地语境，结合讽刺、滑稽与音乐表现。",
+      "ticketUrl": "https://thecultch.com/event/theatre-replacements-east-van-panto-hercules/",
+      "sourceUrl": "https://thecultch.com/event/theatre-replacements-east-van-panto-hercules/",
+      "sourceName": "剧院官网",
+      "end": "2027-01-03",
+      "type": "音乐喜剧 / Panto",
+      "tags": [
+        "本地剧团",
+        "喜剧"
+      ],
+      "verification": "官方演出期延至 1 月 10 日；具体场次须核对。"
+    },
+    {
+      "id": "angry-birds",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "The Angry Birds Movie 3",
+      "titleZh": "愤怒的小鸟3",
+      "venue": "Cineplex Odeon International Village",
+      "cityName": "Vancouver",
+      "start": "2026-12-28",
+      "description": "动画喜剧系列电影。已在该影院的排片索引中找到影片；购票前核实具体场次。",
+      "ticketUrl": "https://www.cineplex.com/",
+      "sourceUrl": "https://www.frontrowcentre.com/cinema/british-columbia/vancouver/cineplex-odeon-international-village-cinemas/",
+      "sourceName": "Front Row Centre",
+      "type": "院线电影",
+      "tags": [
+        "动画",
+        "家庭"
+      ],
+      "verification": "第三方影院排片索引，具体当日时刻尚未逐项核实。"
+    },
+    {
+      "id": "fatherland",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "Fatherland",
+      "titleZh": "祖国（暂译）",
+      "venue": "VIFF Centre – VIFF Cinema",
+      "cityName": "Vancouver",
+      "start": "2026-12-28",
+      "description": "帕维乌·帕夫利科夫斯基执导，讲述诺贝尔文学奖得主托马斯·曼和女儿返回战后德国的故事，围绕家庭、故国与历史责任展开。",
+      "ticketUrl": "https://viff.org/whats-on/page/3/?dates=2026",
+      "sourceUrl": "https://viff.org/whats-on/page/3/?dates=2026",
+      "sourceName": "VIFF 官网",
+      "end": "2026-12-29",
+      "type": "VIFF 放映",
+      "tags": [
+        "剧情",
+        "82 分钟",
+        "影展重映"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "17:30"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "14:00"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "you-can-see",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "You Can See Everything",
+      "titleZh": "你能看见一切（暂译）",
+      "venue": "VIFF Centre – VIFF Cinema",
+      "cityName": "Vancouver",
+      "start": "2026-12-28",
+      "description": "纪录片，围绕伊丽莎白·霍姆斯及其对往事的说法展开，关注真相与叙述。",
+      "ticketUrl": "https://viff.org/whats-on/page/3/?dates=2026",
+      "sourceUrl": "https://viff.org/whats-on/page/3/?dates=2026",
+      "sourceName": "VIFF 官网",
+      "type": "VIFF 放映",
+      "tags": [
+        "纪录片",
+        "175 分钟"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "19:30"
+          ]
+        }
+      ]
+    }
+  ]
+}
