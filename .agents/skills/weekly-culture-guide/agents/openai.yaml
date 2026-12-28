@@ -1,0 +1,4 @@
+interface:
+  display_name: "每周文化指南"
+  short_description: "Research and publish Seattle and Vancouver culture guides"
+  default_prompt: "使用 $weekly-culture-guide 生成并发布本周文化指南。"
