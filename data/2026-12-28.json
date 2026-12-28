@@ -3,79 +3,370 @@
   "label": "2026.12.28 — 2027.01.03",
   "start": "2026-12-28",
   "end": "2027-01-03",
-  "notice": "网站功能测试版 · 仅选取 12 个已查到的节目，不是完整周报。尚未逐一覆盖所有影院、舞台及小众场馆；示意封面并非官方海报。",
+  "notice": "本周扩展版 · 12/28–1/3 · 120张节目／影片场馆卡片。跨场馆放映分别列出；没有可核实的场次或价格不作猜测。",
   "coverage": {
-    "summary": "测试数据只用于验证网站功能；正式周报须扩大检索并核对信息。",
+    "summary": "基于场馆、票务、当地音乐与电影日历的本周扩展清单，不是全域排片的完整性保证。",
     "notes": [
-      "西雅图及周边：以 Redmond 出发约一小时车程为参考，包含 Edmonds、Federal Way 等。",
-      "大温哥华：Vancouver 与周边 Burnaby、Richmond、Surrey、North Vancouver 等，独立呈现。",
-      "正式周报逐项收录商业和独立音乐演出、话剧和音乐剧；院线电影排除印度电影，优先核查 SIFF 与 VIFF。",
-      "节目图像如无可核实、可使用的海报，则显示类型示意。场次缺失不会自行推断。"
+      "西雅图与周边：覆盖 Redmond、Bellevue、Everett、Shoreline、Tukwila 等；尚未完成 Edmonds、Federal Way 及其他外围影院的逐场核查。",
+      "大温哥华：覆盖 Vancouver、Richmond、North Vancouver、Burnaby、Surrey 等；部分院线及跨年后场次尚未公布或无法取得。",
+      "影院：印度电影排除；SIFF Uptown、Downtown、The Beacon、VIFF Centre、Rio、Cinematheque 等独立影院分别展开。不将仅有上映消息的电影冒充已确认放映。",
+      "音乐：有资料的节目提供艺人图片与代表作试听搜索；未核实代表作时仅链接艺人作品，不冒充热门单曲。",
+      "话剧和音乐剧：部分节目目前只核实了演出日期范围，未确认每天场次。票价与场次以票务页为准。",
+      "若缺少官方海报，显示类别示意图。各卡片均有来源；票务链接可能指向场馆或排片日历。"
     ]
   },
   "events": [
     {
-      "id": "high-on-fire",
-      "city": "seattle",
-      "category": "music",
-      "title": "High On Fire",
-      "titleZh": "High On Fire",
-      "venue": "The Showbox",
-      "cityName": "Seattle",
-      "start": "2027-01-01",
-      "description": "重型金属三人组，以沉重的吉他音墙和强烈现场冲击力著称；本场还有 ZEKE。",
-      "ticketUrl": "https://www.axs.com/events/1612168/high-on-fire-tickets",
-      "sourceUrl": "https://www.showboxpresents.com/events/detail/1612168",
-      "sourceName": "场馆官网",
+      "id": "42nd-street",
+      "city": "vancouver",
+      "category": "stage",
+      "title": "42nd Street",
+      "titleZh": "第四十二街",
+      "venue": "Gateway Theatre",
+      "cityName": "Richmond",
+      "start": "2026-12-28",
+      "description": "经典百老汇音乐剧：年轻演员佩吉前往纽约追逐舞台梦想，充满踢踏舞与黄金时代的歌舞风格。",
+      "ticketUrl": "https://www.gatewaytheatre.com/events/42nd-street/",
+      "sourceUrl": "https://www.gatewaytheatre.com/events/42nd-street/",
+      "sourceName": "剧院官网",
+      "end": "2027-01-02",
+      "type": "音乐剧",
       "tags": [
-        "重金属",
-        "Live house"
+        "百老汇",
+        "踢踏舞",
+        "6+"
       ],
-      "type": "乐队现场",
+      "verification": "演出期覆盖本周，具体演出日和时段以购票页为准。"
+    },
+    {
+      "id": "vancouver-stage-a-christmas-story-deep-cove-stage-society",
+      "city": "vancouver",
+      "category": "stage",
+      "title": "A Christmas Story",
+      "titleZh": "圣诞故事",
+      "venue": "Deep Cove Stage Society",
+      "cityName": "North Vancouver",
+      "description": "经典圣诞家庭故事的舞台改编。",
+      "sourceUrl": "https://www.vpl.ca/auditions-productions/current-productions",
+      "ticketUrl": "https://www.vpl.ca/auditions-productions/current-productions",
+      "sourceName": "公开日历",
+      "start": "2026-12-28",
+      "end": "2026-12-31",
+      "dates": [],
+      "type": "话剧",
+      "verification": "已确认制作演出日期范围；具体当日演出时刻及是否有休演日请核对购票日历。"
+    },
+    {
+      "id": "seattle-arthouse-all-of-a-sudden-siff-cinema-uptown",
+      "city": "seattle",
+      "category": "arthouse",
+      "title": "All of a Sudden",
+      "titleZh": "突然之间（暂译）",
+      "venue": "SIFF Cinema Uptown",
+      "cityName": "Seattle",
+      "description": "滨口龙介执导的剧情片。",
+      "sourceUrl": "https://seattleindie.club/theaters/siff-uptown/",
+      "ticketUrl": "https://www.siff.net/cinema",
+      "sourceName": "Seattle Independent Theaters / SIFF",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
       "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "12:15",
+            "15:15",
+            "18:45"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "12:15",
+            "15:15",
+            "18:45"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "12:15",
+            "15:15",
+            "18:45"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "times": [
+            "14:00"
+          ]
+        },
         {
           "date": "2027-01-01",
           "times": [
-            "20:00"
+            "12:15",
+            "15:15",
+            "18:45"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "times": [
+            "12:15",
+            "15:15",
+            "18:45"
           ]
         }
       ],
-      "song": {
-        "title": "Electric Messiah",
-        "url": "https://open.spotify.com/search/High%20On%20Fire%20Electric%20Messiah"
-      }
+      "type": "独立／艺术电影"
     },
     {
-      "id": "fisher",
-      "city": "seattle",
-      "category": "music",
-      "title": "FISHER",
-      "titleZh": "FISHER",
-      "venue": "WAMU Theater",
-      "cityName": "Seattle",
-      "start": "2027-01-01",
-      "description": "元旦电子舞曲演出，以 tech house 舞池音乐为主要特色。",
-      "ticketUrl": "https://www.wamutheater.com/",
-      "sourceUrl": "https://www.wamutheater.com/",
-      "sourceName": "场馆官网",
-      "tags": [
-        "电子音乐",
-        "Tech house",
-        "18+"
-      ],
-      "type": "电子音乐",
+      "id": "vancouver-arthouse-all-of-a-sudden-viff-centre",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "All of a Sudden",
+      "titleZh": "突然之间（暂译）",
+      "venue": "VIFF Centre",
+      "cityName": "Vancouver",
+      "description": "滨口龙介执导的剧情片。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://viff.org/whats-on/",
+      "sourceName": "VIFF／当地排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
       "dates": [
         {
-          "date": "2027-01-01",
+          "date": "2026-12-28",
           "times": [
+            "13:30"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
+    },
+    {
+      "id": "seattle-commercial-avengers-doomsday-regal-bella-bottega",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "Avengers: Doomsday",
+      "titleZh": "复仇者联盟5：毁灭之日",
+      "venue": "Regal Bella Bottega",
+      "cityName": "Redmond",
+      "description": "漫威超级英雄系列大规模集结。",
+      "sourceUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=237176&tid=AABSR&showtimehashcode=v2-876c35f8576b55b4771404eef8ae2d5c9189a184eddfd525f0ab20fe6842c09e&a=13311",
+      "ticketUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=237176&tid=AABSR&showtimehashcode=v2-876c35f8576b55b4771404eef8ae2d5c9189a184eddfd525f0ab20fe6842c09e&a=13311",
+      "sourceName": "Fandango 排片",
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "10:40",
+            "12:00",
+            "14:20 (Digital 3D)"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "09:10",
+            "10:40",
+            "12:00"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "tags": [
+        "Action/Adventure",
+        "Sci-Fi/Fantasy",
+        "PG-13"
+      ],
+      "verification": "排片服务仅返回部分影院与日期；时间、影厅请在购票页核对。"
+    },
+    {
+      "id": "vancouver-commercial-avengers-doomsday-cineplex-marine-gateway-and-vip",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "Avengers: Doomsday",
+      "titleZh": "复仇者联盟5：毁灭之日",
+      "venue": "Cineplex Marine Gateway and VIP",
+      "cityName": "Vancouver",
+      "description": "漫威超级英雄系列大规模集结。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "10:30",
+            "12:00",
+            "14:10",
+            "14:30",
+            "14:50",
+            "15:45",
+            "18:00",
+            "18:30"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "vancouver-commercial-avengers-doomsday-caprice-white-rock",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "Avengers: Doomsday",
+      "titleZh": "复仇者联盟5：毁灭之日",
+      "venue": "Caprice White Rock",
+      "cityName": "Surrey",
+      "description": "漫威超级英雄系列大规模集结。",
+      "sourceUrl": "https://www.tribute.ca/showtimes/movie/british-columbia/surrey/",
+      "ticketUrl": "https://www.tribute.ca/showtimes/movie/british-columbia/surrey/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "12:45 (3D)",
+            "15:45",
+            "18:45 (3D)",
+            "21:45"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "vancouver-commercial-avengers-doomsday-cineplex-odeon-international-village",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "Avengers: Doomsday",
+      "titleZh": "复仇者联盟5：毁灭之日",
+      "venue": "Cineplex Odeon International Village",
+      "cityName": "Vancouver",
+      "description": "漫威超级英雄系列大规模集结。",
+      "sourceUrl": "https://www.cinemaclock.com/mapleridge-bc/movie-theaters/cineplex-odeon-international-village",
+      "ticketUrl": "https://www.cinemaclock.com/mapleridge-bc/movie-theaters/cineplex-odeon-international-village",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "10:30",
+            "10:50",
+            "14:10",
+            "14:30",
+            "17:40",
             "21:00"
           ]
         }
       ],
-      "song": {
-        "title": "Losing It",
-        "url": "https://open.spotify.com/search/FISHER%20Losing%20It"
-      }
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "vancouver-arthouse-blind-chance-the-cinematheque",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "Blind Chance",
+      "titleZh": "盲打误撞",
+      "venue": "The Cinematheque",
+      "cityName": "Vancouver",
+      "description": "基耶斯洛夫斯基 1987 年电影，以不同人生路径探究命运。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "当地电影排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "20:30"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
+    },
+    {
+      "id": "seattle-stage-chicka-chicka-boom-boom-the-holiday-show-charlotte-martin-theatre",
+      "city": "seattle",
+      "category": "stage",
+      "title": "Chicka Chicka Boom Boom: The Holiday Show",
+      "titleZh": "字母树：节日特别演出",
+      "venue": "Charlotte Martin Theatre",
+      "cityName": "Seattle",
+      "description": "字母们共同装饰圣诞树，结合歌曲、表演与互动，适合低龄孩子。",
+      "sourceUrl": "https://seattlemag.com/arts/performing-arts/holiday-happenings-your-guide-to-seattles-seasonal-celebrations",
+      "ticketUrl": "https://seattlemag.com/arts/performing-arts/holiday-happenings-your-guide-to-seattles-seasonal-celebrations",
+      "sourceName": "公开日历",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "dates": [],
+      "type": "儿童剧",
+      "verification": "已确认制作演出日期范围；具体当日演出时刻及是否有休演日请核对购票日历。"
+    },
+    {
+      "id": "vancouver-arthouse-coyote-vs-acme-viff-centre",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "Coyote vs. Acme",
+      "titleZh": "郊狼大战 Acme（暂译）",
+      "venue": "VIFF Centre",
+      "cityName": "Vancouver",
+      "description": "动画角色与真人相结合的喜剧。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://viff.org/whats-on/",
+      "sourceName": "VIFF／当地排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "16:00"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
+    },
+    {
+      "id": "vancouver-arthouse-dekalog-the-cinematheque",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "Dekalog",
+      "titleZh": "十诫",
+      "venue": "The Cinematheque",
+      "cityName": "Vancouver",
+      "description": "基耶斯洛夫斯基的波兰电影系列；本场放映具体篇目请核对。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "当地电影排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "18:00"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
     },
     {
       "id": "beauty-beast",
@@ -140,69 +431,44 @@
       ]
     },
     {
-      "id": "jumanji",
+      "id": "seattle-commercial-dune-part-three-regal-bella-bottega",
       "city": "seattle",
       "category": "commercial",
-      "title": "Jumanji: Open World",
-      "titleZh": "勇敢者游戏：开放世界（暂译）",
+      "title": "Dune: Part Three",
+      "titleZh": "沙丘3",
       "venue": "Regal Bella Bottega",
       "cityName": "Redmond",
+      "description": "丹尼斯·维伦纽瓦执导，延续保罗与帝国的科幻史诗。",
+      "sourceUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=244800&tid=AABSR&showtimehashcode=v2-2a08995f37e0c08367d3411b071e4a531416a815dc8231bfb0353c06e55b4e85&a=13311",
+      "ticketUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=244800&tid=AABSR&showtimehashcode=v2-2a08995f37e0c08367d3411b071e4a531416a815dc8231bfb0353c06e55b4e85&a=13311",
+      "sourceName": "Fandango 排片",
       "start": "2026-12-28",
-      "description": "冒险喜剧系列续作。此处仅列出目前核查到的 12 月 28 日排片，其他日期及影厅须另行确认。",
-      "ticketUrl": "https://www.regmovies.com/",
-      "sourceUrl": "https://www.bigscreen.com/Marquee.php?showdate=2026-12-28&theater=853",
-      "sourceName": "BigScreen 排片",
-      "type": "院线电影",
-      "tags": [
-        "冒险",
-        "PG-13",
-        "121 分钟"
-      ],
+      "end": "2026-12-29",
       "dates": [
         {
           "date": "2026-12-28",
           "times": [
-            "10:00",
-            "13:00",
-            "16:10",
-            "19:10",
-            "10:10（3D）"
+            "10:50",
+            "14:40",
+            "18:10"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "10:50",
+            "14:40",
+            "18:10"
           ]
         }
       ],
-      "verification": "第三方排片，订票前请核对影院官网。"
-    },
-    {
-      "id": "mr-irrelevant",
-      "city": "seattle",
-      "category": "commercial",
-      "title": "Mr. Irrelevant",
-      "titleZh": "无名之辈（暂译）",
-      "venue": "Regal Bella Bottega",
-      "cityName": "Redmond",
-      "start": "2026-12-28",
-      "description": "本期排片样例。已查到 Redmond Regal 的周一时间；完整故事介绍和其他影院待正式周报补齐。",
-      "ticketUrl": "https://www.regmovies.com/",
-      "sourceUrl": "https://www.bigscreen.com/Marquee.php?showdate=2026-12-28&theater=853",
-      "sourceName": "BigScreen 排片",
       "type": "院线电影",
       "tags": [
-        "PG-13",
-        "125 分钟"
+        "Action/Adventure",
+        "Sci-Fi/Fantasy",
+        "PG-13"
       ],
-      "dates": [
-        {
-          "date": "2026-12-28",
-          "times": [
-            "09:30",
-            "12:50",
-            "16:00",
-            "19:20",
-            "22:30"
-          ]
-        }
-      ],
-      "verification": "第三方排片，订票前请核对影院官网。"
+      "verification": "排片服务仅返回部分影院与日期；时间、影厅请在购票页核对。"
     },
     {
       "id": "dune",
@@ -229,63 +495,108 @@
             "15:50",
             "19:30"
           ]
-        }
-      ],
-      "verification": "第三方场次与旧页面时间略有差异，以 SIFF 购票页为准。"
-    },
-    {
-      "id": "ian-asher",
-      "city": "vancouver",
-      "category": "music",
-      "title": "Ian Asher",
-      "titleZh": "Ian Asher",
-      "venue": "PNE Forum",
-      "cityName": "Vancouver",
-      "start": "2026-12-29",
-      "description": "以 house 节拍和流行旋律见长的 DJ，PNE Forum 大型现场演出。",
-      "ticketUrl": "https://ticketleader.evenue.net/event/FOR26/GA1229IAN",
-      "sourceUrl": "https://www.ticketleader.ca/events/detail/ianasher",
-      "sourceName": "官方票务",
-      "type": "电子音乐",
-      "tags": [
-        "House",
-        "全年龄",
-        "VIP 19+"
-      ],
-      "dates": [
+        },
         {
           "date": "2026-12-29",
+          "times": []
+        },
+        {
+          "date": "2026-12-30",
+          "times": []
+        },
+        {
+          "date": "2026-12-31",
+          "times": []
+        }
+      ],
+      "verification": "SIFF 官方月度片单确认 12/28–12/31；除已列场次，其他具体时刻请查看 SIFF 官网。",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "vancouver-commercial-dune-part-three-cineplex-marine-gateway-and-vip",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "Dune: Part Three",
+      "titleZh": "沙丘3",
+      "venue": "Cineplex Marine Gateway and VIP",
+      "cityName": "Vancouver",
+      "description": "丹尼斯·维伦纽瓦执导，延续保罗与帝国的科幻史诗。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
           "times": [
-            "18:30"
+            "10:45",
+            "13:30",
+            "14:30",
+            "17:30",
+            "18:20",
+            "21:30",
+            "21:50"
           ]
         }
       ],
-      "song": {
-        "title": "Makeba (Ian Asher Remix)",
-        "url": "https://open.spotify.com/search/Jain%20Makeba%20Ian%20Asher%20Remix"
-      }
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
     },
     {
-      "id": "42nd-street",
+      "id": "vancouver-commercial-dune-part-three-caprice-white-rock",
       "city": "vancouver",
-      "category": "stage",
-      "title": "42nd Street",
-      "titleZh": "第四十二街",
-      "venue": "Gateway Theatre",
-      "cityName": "Richmond",
+      "category": "commercial",
+      "title": "Dune: Part Three",
+      "titleZh": "沙丘3",
+      "venue": "Caprice White Rock",
+      "cityName": "Surrey",
+      "description": "丹尼斯·维伦纽瓦执导，延续保罗与帝国的科幻史诗。",
+      "sourceUrl": "https://www.tribute.ca/showtimes/movie/british-columbia/surrey/",
+      "ticketUrl": "https://www.tribute.ca/showtimes/movie/british-columbia/surrey/",
+      "sourceName": "公开排片",
       "start": "2026-12-28",
-      "description": "经典百老汇音乐剧：年轻演员佩吉前往纽约追逐舞台梦想，充满踢踏舞与黄金时代的歌舞风格。",
-      "ticketUrl": "https://www.gatewaytheatre.com/events/42nd-street/",
-      "sourceUrl": "https://www.gatewaytheatre.com/events/42nd-street/",
-      "sourceName": "剧院官网",
-      "end": "2027-01-02",
-      "type": "音乐剧",
-      "tags": [
-        "百老汇",
-        "踢踏舞",
-        "6+"
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "13:15",
+            "16:15",
+            "19:15",
+            "22:15"
+          ]
+        }
       ],
-      "verification": "演出期覆盖本周，具体演出日和时段以购票页为准。"
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "vancouver-arthouse-dune-part-three-the-park-theatre",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "Dune: Part Three",
+      "titleZh": "沙丘3",
+      "venue": "The Park Theatre",
+      "cityName": "Vancouver",
+      "description": "丹尼斯·维伦纽瓦执导，延续保罗与帝国的科幻史诗。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "当地电影排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "14:30",
+            "18:00",
+            "21:30"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
     },
     {
       "id": "hercules",
@@ -309,45 +620,19 @@
       "verification": "官方演出期延至 1 月 10 日；具体场次须核对。"
     },
     {
-      "id": "angry-birds",
-      "city": "vancouver",
-      "category": "commercial",
-      "title": "The Angry Birds Movie 3",
-      "titleZh": "愤怒的小鸟3",
-      "venue": "Cineplex Odeon International Village",
-      "cityName": "Vancouver",
-      "start": "2026-12-28",
-      "description": "动画喜剧系列电影。已在该影院的排片索引中找到影片；购票前核实具体场次。",
-      "ticketUrl": "https://www.cineplex.com/",
-      "sourceUrl": "https://www.frontrowcentre.com/cinema/british-columbia/vancouver/cineplex-odeon-international-village-cinemas/",
-      "sourceName": "Front Row Centre",
-      "type": "院线电影",
-      "tags": [
-        "动画",
-        "家庭"
-      ],
-      "verification": "第三方影院排片索引，具体当日时刻尚未逐项核实。"
-    },
-    {
-      "id": "fatherland",
+      "id": "vancouver-arthouse-fatherland-viff-centre",
       "city": "vancouver",
       "category": "arthouse",
       "title": "Fatherland",
       "titleZh": "祖国（暂译）",
-      "venue": "VIFF Centre – VIFF Cinema",
+      "venue": "VIFF Centre",
       "cityName": "Vancouver",
+      "description": "帕维乌·帕夫利科夫斯基执导，诺贝尔奖作家托马斯·曼战后回到德国。",
+      "sourceUrl": "https://viff.org/whats-on/?dates=2026",
+      "ticketUrl": "https://viff.org/whats-on/",
+      "sourceName": "VIFF／当地排片",
       "start": "2026-12-28",
-      "description": "帕维乌·帕夫利科夫斯基执导，讲述诺贝尔文学奖得主托马斯·曼和女儿返回战后德国的故事，围绕家庭、故国与历史责任展开。",
-      "ticketUrl": "https://viff.org/whats-on/page/3/?dates=2026",
-      "sourceUrl": "https://viff.org/whats-on/page/3/?dates=2026",
-      "sourceName": "VIFF 官网",
       "end": "2026-12-29",
-      "type": "VIFF 放映",
-      "tags": [
-        "剧情",
-        "82 分钟",
-        "影展重映"
-      ],
       "dates": [
         {
           "date": "2026-12-28",
@@ -361,26 +646,1181 @@
             "14:00"
           ]
         }
-      ]
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
     },
     {
-      "id": "you-can-see",
+      "id": "vancouver-arthouse-fatherland-rio-theatre",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "Fatherland",
+      "titleZh": "祖国（暂译）",
+      "venue": "Rio Theatre",
+      "cityName": "Vancouver",
+      "description": "帕维乌·帕夫利科夫斯基执导，诺贝尔奖作家托马斯·曼战后回到德国。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "当地电影排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "16:45"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
+    },
+    {
+      "id": "seattle-commercial-focker-in-law-amc-southcenter-16",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "Focker-in-Law",
+      "titleZh": "拜见岳父大人：新一代（暂译）",
+      "venue": "AMC Southcenter 16",
+      "cityName": "Tukwila",
+      "description": "家庭喜剧系列续篇。",
+      "sourceUrl": "https://kinocalendar.com/seattle/",
+      "ticketUrl": "https://kinocalendar.com/seattle/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "09:35"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "已查到至少一场；影院还可能有其他时段。"
+    },
+    {
+      "id": "seattle-commercial-hexed-amc-southcenter-16",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "Hexed",
+      "titleZh": "魔咒（暂译）",
+      "venue": "AMC Southcenter 16",
+      "cityName": "Tukwila",
+      "description": "迪士尼动画奇幻冒险。",
+      "sourceUrl": "https://kinocalendar.com/seattle/",
+      "ticketUrl": "https://kinocalendar.com/seattle/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "06:55"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "已查到至少一场；影院还可能有其他时段。"
+    },
+    {
+      "id": "vancouver-commercial-hexed-cineplex-marine-gateway-and-vip",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "Hexed",
+      "titleZh": "魔咒（暂译）",
+      "venue": "Cineplex Marine Gateway and VIP",
+      "cityName": "Vancouver",
+      "description": "迪士尼动画奇幻冒险。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "10:40"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "vancouver-music-hollywood-alberta-guilt-co",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Hollywood Alberta",
+      "titleZh": "Hollywood Alberta",
+      "venue": "Guilt & Co",
+      "cityName": "Vancouver",
+      "description": "Roots／Americana",
+      "sourceUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "ticketUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "sourceName": "公开日历",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Roots／Americana"
+      ],
+      "price": "CAD 12",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Hollywood%20Alberta"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-commercial-i-play-rocky-cinemark-lincoln-square",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "I Play Rocky",
+      "titleZh": "我演洛奇（暂译）",
+      "venue": "Cinemark Lincoln Square",
+      "cityName": "Bellevue",
+      "description": "关于史泰龙创作、争取主演《洛奇》的故事。",
+      "sourceUrl": "https://kinocalendar.com/seattle/",
+      "ticketUrl": "https://kinocalendar.com/seattle/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "07:55"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "已查到至少一场；影院还可能有其他时段。"
+    },
+    {
+      "id": "seattle-commercial-jumanji-open-world-regal-bella-bottega",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "Jumanji: Open World",
+      "titleZh": "勇敢者游戏：开放世界（暂译）",
+      "venue": "Regal Bella Bottega",
+      "cityName": "Redmond",
+      "description": "冒险喜剧系列续集，游戏世界里的冒险再次展开。",
+      "sourceUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=246694&tid=AABSR&showtimehashcode=v2-206d921670c49b2e5ab7b38c47f1787d2b04e6cccf4f1da1e3c6578a7c6eb1aa&a=13311",
+      "ticketUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=246694&tid=AABSR&showtimehashcode=v2-206d921670c49b2e5ab7b38c47f1787d2b04e6cccf4f1da1e3c6578a7c6eb1aa&a=13311",
+      "sourceName": "Fandango 排片",
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "13:00",
+            "16:10",
+            "19:10"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "10:00",
+            "13:00",
+            "16:10"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "10:00",
+            "13:00",
+            "16:10"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "tags": [
+        "Action/Adventure",
+        "Comedy",
+        "Sci-Fi/Fantasy",
+        "PG-13"
+      ],
+      "verification": "排片服务仅返回部分影院与日期；时间、影厅请在购票页核对。"
+    },
+    {
+      "id": "vancouver-commercial-jumanji-open-world-silvercity-riverport",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "Jumanji: Open World",
+      "titleZh": "勇敢者游戏：开放世界（暂译）",
+      "venue": "SilverCity Riverport",
+      "cityName": "Richmond",
+      "description": "冒险喜剧系列续集，游戏世界里的冒险再次展开。",
+      "sourceUrl": "https://www.cinemaclock.com/vancouver-bc/movie-theaters/silvercity-riverport",
+      "ticketUrl": "https://www.cinemaclock.com/vancouver-bc/movie-theaters/silvercity-riverport",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "12:00",
+            "15:10",
+            "18:20",
+            "18:55",
+            "21:30",
+            "22:05"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "12:00",
+            "15:10",
+            "18:20",
+            "18:55",
+            "21:30",
+            "22:05"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "12:00",
+            "15:10",
+            "18:20",
+            "18:55",
+            "21:30",
+            "22:05"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "times": [
+            "12:00",
+            "15:10",
+            "18:20",
+            "18:55",
+            "21:30",
+            "22:05"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "vancouver-commercial-jumanji-open-world-caprice-white-rock",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "Jumanji: Open World",
+      "titleZh": "勇敢者游戏：开放世界（暂译）",
+      "venue": "Caprice White Rock",
+      "cityName": "Surrey",
+      "description": "冒险喜剧系列续集，游戏世界里的冒险再次展开。",
+      "sourceUrl": "https://www.tribute.ca/showtimes/movie/british-columbia/surrey/",
+      "ticketUrl": "https://www.tribute.ca/showtimes/movie/british-columbia/surrey/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "13:00",
+            "16:00",
+            "18:30",
+            "21:10"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "seattle-music-kenny-g-jazz-alley",
+      "city": "seattle",
+      "category": "music",
+      "title": "Kenny G",
+      "titleZh": "凯丽金",
+      "venue": "Jazz Alley",
+      "cityName": "Seattle",
+      "description": "流畅爵士萨克斯风跨年驻演；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/kenny-g-jazz-alley-20261228-2",
+      "ticketUrl": "https://www.jazzalley.com/www-home/?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "19:30",
+            "21:30"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "19:30",
+            "21:30"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "19:30",
+            "21:30"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "times": [
+            "19:30",
+            "21:30"
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "times": [
+            "19:30"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "流畅爵士萨克斯风跨年驻演"
+      ],
+      "song": {
+        "title": "Songbird",
+        "url": "https://open.spotify.com/search/Kenny%20G%20Songbird"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2019/10/kenny-g-ticketmaster-ram-1480x832.jpg",
+      "imageAlt": "Kenny G 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-commercial-la-bola-negra-landmark-crest-cinema-center",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "La bola negra",
+      "titleZh": "黑球（暂译）",
+      "venue": "Landmark Crest Cinema Center",
+      "cityName": "Shoreline",
+      "description": "西班牙导演组合 Javier Ambrossi 与 Javier Calvo 的作品。",
+      "sourceUrl": "https://kinocalendar.com/seattle/",
+      "ticketUrl": "https://kinocalendar.com/seattle/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "已查到至少一场；影院还可能有其他时段。"
+    },
+    {
+      "id": "seattle-stage-lucy-darling-of-the-holidays-neptune-theatre",
+      "city": "seattle",
+      "category": "stage",
+      "title": "Lucy Darling Of The Holidays",
+      "titleZh": "露西·达琳节日奇幻秀",
+      "venue": "Neptune Theatre",
+      "cityName": "Seattle",
+      "description": "魔术、喜剧与现场互动相结合的舞台节目。",
+      "sourceUrl": "https://www.ticketmaster.com/lucy-darling-of-the-holidays-seattle-washington-12-28-2026/event/0F006537D0BEC861",
+      "ticketUrl": "https://www.ticketmaster.com/lucy-darling-of-the-holidays-seattle-washington-12-28-2026/event/0F006537D0BEC861",
+      "sourceName": "Ticketmaster",
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "20:00"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "20:00"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "舞台综艺／魔术",
+      "image": "https://s1.ticketm.net/dam/a/d57/67242117-b8d7-4335-aea2-c2a20dcebd57_SOURCE",
+      "verification": "非传统话剧，作为舞台演出附录。"
+    },
+    {
+      "id": "seattle-commercial-mr-irrelevant-regal-bella-bottega",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "Mr. Irrelevant",
+      "titleZh": "无名之辈（暂译）",
+      "venue": "Regal Bella Bottega",
+      "cityName": "Redmond",
+      "description": "橄榄球运动题材剧情片。",
+      "sourceUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=246468&tid=AABSR&showtimehashcode=v2-b43aeea4a60722b3cfe70a7b78e58b6f663a666b17834b61cc72370f8578a998&a=13311",
+      "ticketUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=246468&tid=AABSR&showtimehashcode=v2-b43aeea4a60722b3cfe70a7b78e58b6f663a666b17834b61cc72370f8578a998&a=13311",
+      "sourceName": "Fandango 排片",
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "12:50",
+            "16:00",
+            "19:20"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "09:30",
+            "12:50",
+            "16:00"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "09:30",
+            "12:50",
+            "16:00"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "tags": [
+        "Drama",
+        "PG-13"
+      ],
+      "verification": "排片服务仅返回部分影院与日期；时间、影厅请在购票页核对。"
+    },
+    {
+      "id": "vancouver-commercial-mr-irrelevant-silvercity-riverport",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "Mr. Irrelevant",
+      "titleZh": "无名之辈（暂译）",
+      "venue": "SilverCity Riverport",
+      "cityName": "Richmond",
+      "description": "橄榄球运动题材剧情片。",
+      "sourceUrl": "https://www.cinemaclock.com/vancouver-bc/movie-theaters/silvercity-riverport",
+      "ticketUrl": "https://www.cinemaclock.com/vancouver-bc/movie-theaters/silvercity-riverport",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "12:10",
+            "15:30",
+            "19:00",
+            "22:10"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "12:10",
+            "15:30",
+            "19:00",
+            "22:10"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "12:10",
+            "15:30",
+            "19:00",
+            "22:10"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "times": [
+            "12:10",
+            "15:30",
+            "19:00",
+            "22:10"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "seattle-music-old-time-music-union-tractor-tavern",
+      "city": "seattle",
+      "category": "music",
+      "title": "Old Time Music Union",
+      "titleZh": "Old Time Music Union",
+      "venue": "Tractor Tavern",
+      "cityName": "Seattle",
+      "description": "传统弦乐／民间音乐聚会；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/old-time-music-union-tractor-tavern-20261228",
+      "ticketUrl": "https://app.opendate.io/e/tractor-square-dance-old-time-music-union-w-tony-mates-calling-december-28-2026-761638?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "18:30"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "传统弦乐／民间音乐聚会"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Old%20Time%20Music%20Union"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Old Time Music Union 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-stage-peter-pan-goes-wrong-bagley-wright-theater",
+      "city": "seattle",
+      "category": "stage",
+      "title": "Peter Pan Goes Wrong",
+      "titleZh": "彼得潘大崩坏",
+      "venue": "Bagley Wright Theater",
+      "cityName": "Seattle",
+      "description": "一群业余演员努力上演彼得潘，但舞台事故与失控情节接连不断。",
+      "sourceUrl": "https://seattlemag.com/arts/performing-arts/holiday-happenings-your-guide-to-seattles-seasonal-celebrations",
+      "ticketUrl": "https://seattlemag.com/arts/performing-arts/holiday-happenings-your-guide-to-seattles-seasonal-celebrations",
+      "sourceName": "公开日历",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "dates": [],
+      "type": "话剧／喜剧",
+      "verification": "已确认制作演出日期范围；具体当日演出时刻及是否有休演日请核对购票日历。"
+    },
+    {
+      "id": "seattle-commercial-possible-love-landmark-crest-cinema-center",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "Possible Love",
+      "titleZh": "可能的爱情（暂译）",
+      "venue": "Landmark Crest Cinema Center",
+      "cityName": "Shoreline",
+      "description": "李沧东执导的韩国剧情片。",
+      "sourceUrl": "https://kinocalendar.com/seattle/",
+      "ticketUrl": "https://kinocalendar.com/seattle/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "13:00"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "已查到至少一场；影院还可能有其他时段。"
+    },
+    {
+      "id": "vancouver-stage-sleeping-beauty-metro-theatre",
+      "city": "vancouver",
+      "category": "stage",
+      "title": "Sleeping Beauty",
+      "titleZh": "睡美人",
+      "venue": "Metro Theatre",
+      "cityName": "Vancouver",
+      "description": "英国传统节日 pantomime：喜剧、音乐和观众互动。",
+      "sourceUrl": "https://www.vancouverplays.com/preview-metro-sleeping-beauty-26.shtml",
+      "ticketUrl": "https://www.vancouverplays.com/preview-metro-sleeping-beauty-26.shtml",
+      "sourceName": "公开日历",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "dates": [],
+      "type": "节日戏剧",
+      "verification": "已确认制作演出日期范围；具体当日演出时刻及是否有休演日请核对购票日历。"
+    },
+    {
+      "id": "vancouver-music-targetboyfahd-guilt-co",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Targetboyfahd",
+      "titleZh": "Targetboyfahd",
+      "venue": "Guilt & Co",
+      "cityName": "Vancouver",
+      "description": "Afrobeat／Afrosoul",
+      "sourceUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "ticketUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "sourceName": "公开日历",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Afrobeat／Afrosoul"
+      ],
+      "price": "CAD 8",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Targetboyfahd"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-commercial-the-angry-birds-movie-3-regal-bella-bottega",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "The Angry Birds Movie 3",
+      "titleZh": "愤怒的小鸟3",
+      "venue": "Regal Bella Bottega",
+      "cityName": "Redmond",
+      "description": "系列动画续集，家庭娱乐向。",
+      "sourceUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=242404&tid=AABSR&showtimehashcode=v2-4f502ca84a5a7256a5b9f296d99c5064a9ffd6c101496396085028bf1ed5fe19&a=13311",
+      "ticketUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=242404&tid=AABSR&showtimehashcode=v2-4f502ca84a5a7256a5b9f296d99c5064a9ffd6c101496396085028bf1ed5fe19&a=13311",
+      "sourceName": "Fandango 排片",
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "11:40",
+            "14:25",
+            "17:00"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "09:00",
+            "11:40",
+            "14:25"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "tags": [
+        "Action/Adventure",
+        "Animated",
+        "Animation",
+        "Comedy",
+        "Kids & Family",
+        "PG"
+      ],
+      "verification": "排片服务仅返回部分影院与日期；时间、影厅请在购票页核对。"
+    },
+    {
+      "id": "vancouver-commercial-the-angry-birds-movie-3-cineplex-marine-gateway-and-vip",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "The Angry Birds Movie 3",
+      "titleZh": "愤怒的小鸟3",
+      "venue": "Cineplex Marine Gateway and VIP",
+      "cityName": "Vancouver",
+      "description": "系列动画续集，家庭娱乐向。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "10:30",
+            "13:10",
+            "15:50",
+            "18:30"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "vancouver-commercial-the-angry-birds-movie-3-cineplex-odeon-international-village",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "The Angry Birds Movie 3",
+      "titleZh": "愤怒的小鸟3",
+      "venue": "Cineplex Odeon International Village",
+      "cityName": "Vancouver",
+      "description": "系列动画续集，家庭娱乐向。",
+      "sourceUrl": "https://www.cinemaclock.com/mapleridge-bc/movie-theaters/cineplex-odeon-international-village",
+      "ticketUrl": "https://www.cinemaclock.com/mapleridge-bc/movie-theaters/cineplex-odeon-international-village",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "10:30",
+            "13:10",
+            "15:50",
+            "18:30"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "seattle-commercial-the-debut-amc-southcenter-16",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "The Debut",
+      "titleZh": "首演（暂译）",
+      "venue": "AMC Southcenter 16",
+      "cityName": "Tukwila",
+      "description": "杰西·艾森伯格执导的影片。",
+      "sourceUrl": "https://kinocalendar.com/seattle/",
+      "ticketUrl": "https://kinocalendar.com/seattle/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "07:00"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "已查到至少一场；影院还可能有其他时段。"
+    },
+    {
+      "id": "seattle-arthouse-the-debut-siff-cinema-uptown",
+      "city": "seattle",
+      "category": "arthouse",
+      "title": "The Debut",
+      "titleZh": "首演（暂译）",
+      "venue": "SIFF Cinema Uptown",
+      "cityName": "Seattle",
+      "description": "杰西·艾森伯格执导的影片。",
+      "sourceUrl": "https://seattleindie.club/theaters/siff-uptown/",
+      "ticketUrl": "https://www.siff.net/cinema",
+      "sourceName": "Seattle Independent Theaters / SIFF",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "12:30",
+            "15:50",
+            "19:30"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "12:30",
+            "15:50",
+            "19:30"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "12:30",
+            "15:50",
+            "19:30"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "times": [
+            "15:15",
+            "18:30"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "times": [
+            "12:30",
+            "15:50",
+            "19:30"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "times": [
+            "12:30",
+            "15:50",
+            "19:30"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影"
+    },
+    {
+      "id": "seattle-commercial-the-further-mis-adventures-of-cliff-booth-landmark-crest-cinema-center",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "titleZh": "克里夫·布斯的进一步冒险（暂译）",
+      "venue": "Landmark Crest Cinema Center",
+      "cityName": "Shoreline",
+      "description": "大卫·芬奇执导，延续《好莱坞往事》角色的作品。",
+      "sourceUrl": "https://kinocalendar.com/seattle/",
+      "ticketUrl": "https://kinocalendar.com/seattle/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "16:30"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "已查到至少一场；影院还可能有其他时段。"
+    },
+    {
+      "id": "vancouver-arthouse-the-history-of-concrete-viff-centre",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "The History of Concrete",
+      "titleZh": "混凝土史（暂译）",
+      "venue": "VIFF Centre",
+      "cityName": "Vancouver",
+      "description": "独立电影节放映作品。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://viff.org/whats-on/",
+      "sourceName": "VIFF／当地排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "20:40"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
+    },
+    {
+      "id": "seattle-commercial-the-hunger-games-sunrise-on-the-reaping-amc-southcenter-16",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "titleZh": "饥饿游戏：收割日出",
+      "venue": "AMC Southcenter 16",
+      "cityName": "Tukwila",
+      "description": "系列前传，围绕年轻的黑密斯与第50届饥饿游戏。",
+      "sourceUrl": "https://kinocalendar.com/seattle/",
+      "ticketUrl": "https://kinocalendar.com/seattle/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "07:45"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "已查到至少一场；影院还可能有其他时段。"
+    },
+    {
+      "id": "vancouver-stage-the-sword-in-the-stone-presentation-house-theatre",
+      "city": "vancouver",
+      "category": "stage",
+      "title": "The Sword in the Stone",
+      "titleZh": "石中剑",
+      "venue": "Presentation House Theatre",
+      "cityName": "North Vancouver",
+      "description": "亚瑟王少年时代与传奇之剑的舞台改编。",
+      "sourceUrl": "https://www.vpl.ca/auditions-productions/current-productions",
+      "ticketUrl": "https://www.vpl.ca/auditions-productions/current-productions",
+      "sourceName": "公开日历",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "dates": [],
+      "type": "家庭话剧",
+      "verification": "已确认制作演出日期范围；具体当日演出时刻及是否有休演日请核对购票日历。"
+    },
+    {
+      "id": "vancouver-arthouse-the-tales-of-hoffmann-the-cinematheque",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "The Tales of Hoffmann",
+      "titleZh": "霍夫曼的故事",
+      "venue": "The Cinematheque",
+      "cityName": "Vancouver",
+      "description": "1951 年歌剧电影，融合舞台、音乐与绚丽影像。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "当地电影排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "15:00"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
+    },
+    {
+      "id": "vancouver-arthouse-to-hold-a-mountain-viff-centre",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "To Hold a Mountain",
+      "titleZh": "拥抱一座山（暂译）",
+      "venue": "VIFF Centre",
+      "cityName": "Vancouver",
+      "description": "纪录电影，独立电影节放映。",
+      "sourceUrl": "https://movieclock.app/date/2026-12-28",
+      "ticketUrl": "https://viff.org/whats-on/",
+      "sourceName": "VIFF／当地排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "13:45",
+            "18:20"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
+    },
+    {
+      "id": "seattle-commercial-werwulf-regal-bella-bottega",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "Werwulf",
+      "titleZh": "狼人（暂译）",
+      "venue": "Regal Bella Bottega",
+      "cityName": "Redmond",
+      "description": "罗伯特·艾格斯执导的历史恐怖电影。",
+      "sourceUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=246368&tid=AABSR&showtimehashcode=v2-e16a10a8e31c1215db4812a63f2573bc208519480c000f0672a95f8cfbc833b7&a=13311",
+      "ticketUrl": "https://tickets.fandango.com/transaction/ticketing/ticketboxoffice.aspx?mid=246368&tid=AABSR&showtimehashcode=v2-e16a10a8e31c1215db4812a63f2573bc208519480c000f0672a95f8cfbc833b7&a=13311",
+      "sourceName": "Fandango 排片",
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "12:40",
+            "15:50",
+            "18:50"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "09:05",
+            "12:40",
+            "15:50"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "09:05",
+            "12:40"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "tags": [
+        "Drama",
+        "Horror",
+        "Mystery & Thriller",
+        "R"
+      ],
+      "verification": "排片服务仅返回部分影院与日期；时间、影厅请在购票页核对。"
+    },
+    {
+      "id": "seattle-arthouse-werwulf-siff-cinema-uptown",
+      "city": "seattle",
+      "category": "arthouse",
+      "title": "Werwulf",
+      "titleZh": "狼人（暂译）",
+      "venue": "SIFF Cinema Uptown",
+      "cityName": "Seattle",
+      "description": "罗伯特·艾格斯执导的历史恐怖电影。",
+      "sourceUrl": "https://seattleindie.club/theaters/siff-uptown/",
+      "ticketUrl": "https://www.siff.net/cinema",
+      "sourceName": "Seattle Independent Theaters / SIFF",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "12:45",
+            "16:35",
+            "19:45"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "times": [
+            "12:45",
+            "16:35",
+            "19:45"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "times": [
+            "12:45",
+            "16:35",
+            "19:45"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "times": [
+            "14:30",
+            "18:15"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "times": [
+            "12:45",
+            "16:30",
+            "19:45"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "times": [
+            "12:45",
+            "16:30",
+            "19:45"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影"
+    },
+    {
+      "id": "vancouver-music-wes-anderson-trio-district-bar-restaurant",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Wes Anderson Trio",
+      "titleZh": "Wes Anderson Trio",
+      "venue": "District Bar Restaurant",
+      "cityName": "Vancouver",
+      "description": "爵士三重奏",
+      "sourceUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "ticketUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "sourceName": "公开日历",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士三重奏"
+      ],
+      "price": "免费",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Wes%20Anderson%20Trio"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "vancouver-arthouse-wildwood-rio-theatre",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "Wildwood",
+      "titleZh": "荒野森林（暂译）",
+      "venue": "Rio Theatre",
+      "cityName": "Vancouver",
+      "description": "定格动画奇幻冒险。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "当地电影排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "13:45"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
+    },
+    {
+      "id": "vancouver-arthouse-you-can-see-everything-viff-centre",
       "city": "vancouver",
       "category": "arthouse",
       "title": "You Can See Everything",
-      "titleZh": "你能看见一切（暂译）",
-      "venue": "VIFF Centre – VIFF Cinema",
+      "titleZh": "你可以看到一切（暂译）",
+      "venue": "VIFF Centre",
       "cityName": "Vancouver",
+      "description": "围绕伊丽莎白·霍姆斯的纪录片。",
+      "sourceUrl": "https://viff.org/whats-on/?dates=2026",
+      "ticketUrl": "https://viff.org/whats-on/",
+      "sourceName": "VIFF／当地排片",
       "start": "2026-12-28",
-      "description": "纪录片，围绕伊丽莎白·霍姆斯及其对往事的说法展开，关注真相与叙述。",
-      "ticketUrl": "https://viff.org/whats-on/page/3/?dates=2026",
-      "sourceUrl": "https://viff.org/whats-on/page/3/?dates=2026",
-      "sourceName": "VIFF 官网",
-      "type": "VIFF 放映",
-      "tags": [
-        "纪录片",
-        "175 分钟"
-      ],
+      "end": "2026-12-28",
       "dates": [
         {
           "date": "2026-12-28",
@@ -388,7 +1828,2114 @@
             "19:30"
           ]
         }
-      ]
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
+    },
+    {
+      "id": "vancouver-arthouse-you-can-see-everything-rio-theatre",
+      "city": "vancouver",
+      "category": "arthouse",
+      "title": "You Can See Everything",
+      "titleZh": "你可以看到一切（暂译）",
+      "venue": "Rio Theatre",
+      "cityName": "Vancouver",
+      "description": "围绕伊丽莎白·霍姆斯的纪录片。",
+      "sourceUrl": "https://cinematlas.net/city/vancouver/",
+      "ticketUrl": "https://cinematlas.net/city/vancouver/",
+      "sourceName": "当地电影排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实列出的场次，其他日期请查看场馆。"
+    },
+    {
+      "id": "seattle-commercial-zero-a-d-the-birth-of-christ-regal-bella-bottega",
+      "city": "seattle",
+      "category": "commercial",
+      "title": "Zero A.D: The Birth of Christ",
+      "titleZh": "公元零年：基督诞生（暂译）",
+      "venue": "Regal Bella Bottega",
+      "cityName": "Redmond",
+      "description": "圣经题材历史剧情片。",
+      "sourceUrl": "https://kinocalendar.com/seattle/",
+      "ticketUrl": "https://kinocalendar.com/seattle/",
+      "sourceName": "公开排片",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "times": [
+            "09:50"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "已查到至少一场；影院还可能有其他时段。"
+    },
+    {
+      "id": "vancouver-music-ben-cai-guilt-co",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Ben Cai",
+      "titleZh": "Ben Cai",
+      "venue": "Guilt & Co",
+      "cityName": "Vancouver",
+      "description": "爵士融合",
+      "sourceUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "ticketUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "sourceName": "公开日历",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士融合"
+      ],
+      "price": "CAD 8",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Ben%20Cai"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-glitterfox-tractor-tavern",
+      "city": "seattle",
+      "category": "music",
+      "title": "Glitterfox",
+      "titleZh": "Glitterfox",
+      "venue": "Tractor Tavern",
+      "cityName": "Seattle",
+      "description": "波特兰独立民谣摇滚；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/glitterfox-tractor-tavern-20261229",
+      "ticketUrl": "https://app.opendate.io/e/glitterfox-w-guests-december-29-2026-794953?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "波特兰独立民谣摇滚"
+      ],
+      "song": {
+        "title": "Drive",
+        "url": "https://open.spotify.com/search/Glitterfox%20Drive"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2025/02/glitterfox-1480x832.png",
+      "imageAlt": "Glitterfox 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-ian-asher-pne-forum",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Ian Asher",
+      "titleZh": "伊恩·阿舍",
+      "venue": "PNE Forum",
+      "cityName": "Vancouver",
+      "description": "House 电子音乐及混音；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/ian-asher-pne-forum-20261229",
+      "ticketUrl": "https://www.ticketleader.ca/events/detail/ianasher",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "times": [
+            "18:30"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "House 电子音乐及混音"
+      ],
+      "song": {
+        "title": "Makeba (Ian Asher Remix)",
+        "url": "https://open.spotify.com/search/Ian%20Asher%20Makeba%20(Ian%20Asher%20Remix)"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Ian Asher 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-miller-time-a-tribute-to-steve-miller-nectar-lounge",
+      "city": "seattle",
+      "category": "music",
+      "title": "Miller Time - A Tribute to Steve Miller",
+      "titleZh": "Miller Time：Steve Miller 致敬",
+      "venue": "Nectar Lounge",
+      "cityName": "Seattle",
+      "description": "经典摇滚致敬；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/miller-time-a-tribute-to-steve-miller-nectar-lounge-20261229",
+      "ticketUrl": "https://www.tixr.com/groups/nectarlounge/events/miller-time-a-tribute-to-the-steve-miller-band-with-canadian-bakin-hits-from-the-great-white-north--205742?utm_campaign=jambase&utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "经典摇滚致敬"
+      ],
+      "song": {
+        "title": "The Joker",
+        "url": "https://open.spotify.com/search/Steve%20Miller%20Band%20The%20Joker"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Miller Time - A Tribute to Steve Miller 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-arthouse-ordet-the-beacon",
+      "city": "seattle",
+      "category": "arthouse",
+      "title": "Ordet",
+      "titleZh": "词语",
+      "venue": "The Beacon",
+      "cityName": "Seattle",
+      "description": "卡尔·西奥多·德莱叶关于信仰与家庭的经典电影。",
+      "sourceUrl": "https://www.thebeacon.film/",
+      "ticketUrl": "https://www.thebeacon.film/",
+      "sourceName": "The Beacon 官网",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "times": []
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实放映日期，具体时间请点官网。"
+    },
+    {
+      "id": "seattle-arthouse-the-apartment-the-beacon",
+      "city": "seattle",
+      "category": "arthouse",
+      "title": "The Apartment",
+      "titleZh": "公寓春光",
+      "venue": "The Beacon",
+      "cityName": "Seattle",
+      "description": "比利·怀尔德经典浪漫喜剧。",
+      "sourceUrl": "https://www.thebeacon.film/",
+      "ticketUrl": "https://www.thebeacon.film/",
+      "sourceName": "The Beacon 官网",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "times": []
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实放映日期，具体时间请点官网。"
+    },
+    {
+      "id": "vancouver-music-the-bradley-mcgillivray-blues-band-guilt-co",
+      "city": "vancouver",
+      "category": "music",
+      "title": "The Bradley McGillivray Blues Band",
+      "titleZh": "The Bradley McGillivray Blues Band",
+      "venue": "Guilt & Co",
+      "cityName": "Vancouver",
+      "description": "布鲁斯",
+      "sourceUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "ticketUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "sourceName": "公开日历",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "布鲁斯"
+      ],
+      "price": "CAD 12",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/The%20Bradley%20McGillivray%20Blues%20Band"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-voodoo-birds-orient-express",
+      "city": "seattle",
+      "category": "music",
+      "title": "Voodoo Birds",
+      "titleZh": "Voodoo Birds",
+      "venue": "Orient Express",
+      "cityName": "Seattle",
+      "description": "小型酒吧现场；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/voodoo-birds-orient-express-20261229",
+      "ticketUrl": "https://www.jambase.com/show/voodoo-birds-orient-express-20261229",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "小型酒吧现场"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Voodoo%20Birds"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2026/12/voodoo-birds-1480x832.jpg",
+      "imageAlt": "Voodoo Birds 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-alex-flock-solo-guilt-co",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Alex Flock (solo)",
+      "titleZh": "Alex Flock (solo)",
+      "venue": "Guilt & Co",
+      "cityName": "Vancouver",
+      "description": "Funk／Fusion 吉他",
+      "sourceUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "ticketUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "sourceName": "公开日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Funk／Fusion 吉他"
+      ],
+      "price": "CAD 8",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Alex%20Flock%20(solo)"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-andy-coe-band-hidden-hall",
+      "city": "seattle",
+      "category": "music",
+      "title": "Andy Coe Band",
+      "titleZh": "Andy Coe Band",
+      "venue": "Hidden Hall",
+      "cityName": "Seattle",
+      "description": "即兴摇滚；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/andy-coe-band-hidden-hall-20261230",
+      "ticketUrl": "https://www.tixr.com/groups/hiddenhall/events/andy-coe-band-2-nights--210887?utm_campaign=jambase&utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-30",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "19:00"
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "即兴摇滚"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Andy%20Coe%20Band"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Andy Coe Band 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-blessing-bled-chimanga-the-rabbit-box",
+      "city": "seattle",
+      "category": "music",
+      "title": "Blessing Bled Chimanga",
+      "titleZh": "Blessing Bled Chimanga",
+      "venue": "The Rabbit Box",
+      "cityName": "Seattle",
+      "description": "非洲节奏与跨界音乐；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/blessing-bled-chimanga-the-rabbit-box-20261230",
+      "ticketUrl": "https://tickets.venuepilot.com/e/blessing-bled-chimanga-2026-12-30-the-rabbit-box-theatre-seattle-62f766?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "非洲节奏与跨界音乐"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Blessing%20Bled%20Chimanga"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Blessing Bled Chimanga 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-bonnie-northgraves-hot-jazz-wednesdays-guilt-co",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Bonnie Northgraves: Hot Jazz Wednesdays",
+      "titleZh": "Bonnie Northgraves: Hot Jazz Wednesdays",
+      "venue": "Guilt & Co",
+      "cityName": "Vancouver",
+      "description": "传统爵士／Hot jazz",
+      "sourceUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "ticketUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "sourceName": "公开日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "传统爵士／Hot jazz"
+      ],
+      "price": "CAD 12",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Bonnie%20Northgraves%3A%20Hot%20Jazz%20Wednesdays"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "vancouver-commercial-bts-world-tour-arirang-in-jakarta-live-viewing-silvercity-riverport",
+      "city": "vancouver",
+      "category": "commercial",
+      "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
+      "titleZh": "BTS 雅加达巡演直播放映",
+      "venue": "SilverCity Riverport",
+      "cityName": "Richmond",
+      "description": "演唱会影院转播特别场。",
+      "sourceUrl": "https://www.cinemaclock.com/vancouver-bc/movie-theaters/silvercity-riverport",
+      "ticketUrl": "https://www.cinemaclock.com/vancouver-bc/movie-theaters/silvercity-riverport",
+      "sourceName": "公开排片",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "13:00"
+          ]
+        }
+      ],
+      "type": "院线电影",
+      "verification": "第三方排片；场次仅代表实际取得的日期，其他日期以影院为准。"
+    },
+    {
+      "id": "vancouver-music-chelsea-mcbride-trio-brentwood-presbyterian-church",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Chelsea McBride Trio",
+      "titleZh": "Chelsea McBride Trio",
+      "venue": "Brentwood Presbyterian Church",
+      "cityName": "Burnaby",
+      "description": "爵士三重奏",
+      "sourceUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "ticketUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "sourceName": "公开日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士三重奏"
+      ],
+      "price": "随意捐赠",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Chelsea%20McBride%20Trio"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "vancouver-music-cory-weeds-quartet-frankie-s-jazz-club",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Cory Weeds Quartet",
+      "titleZh": "Cory Weeds Quartet",
+      "venue": "Frankie's Jazz Club",
+      "cityName": "Vancouver",
+      "description": "萨克斯爵士四重奏",
+      "sourceUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "ticketUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "sourceName": "公开日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "萨克斯爵士四重奏"
+      ],
+      "price": "CAD 8.49+",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Cory%20Weeds%20Quartet"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-dillon-francis-the-crocodile",
+      "city": "seattle",
+      "category": "music",
+      "title": "Dillon Francis",
+      "titleZh": "迪伦·弗朗西斯",
+      "venue": "The Crocodile",
+      "cityName": "Seattle",
+      "description": "Moombahton、EDM；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/dillon-francis-the-crocodile-20261230",
+      "ticketUrl": "https://app.opendate.io/e/dillon-francis-december-30-2026-746051?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Moombahton、EDM"
+      ],
+      "song": {
+        "title": "Get Low",
+        "url": "https://open.spotify.com/search/Dillon%20Francis%20Get%20Low"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2026/12/dillon-francis-1480x832.jpg",
+      "imageAlt": "Dillon Francis 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-hip-pocket-tom-arntzen-adam-rohrlick-provence-marinaside",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Hip Pocket: Tom Arntzen & Adam Rohrlick",
+      "titleZh": "Hip Pocket: Tom Arntzen & Adam Rohrlick",
+      "venue": "Provence Marinaside",
+      "cityName": "Vancouver",
+      "description": "爵士二重奏",
+      "sourceUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "ticketUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "sourceName": "公开日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "18:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士二重奏"
+      ],
+      "price": "免费",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Hip%20Pocket%3A%20Tom%20Arntzen%20%26%20Adam%20Rohrlick"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-jenny-don-t-and-the-spurs-tractor-tavern",
+      "city": "seattle",
+      "category": "music",
+      "title": "Jenny Don't and the Spurs",
+      "titleZh": "Jenny Don't and the Spurs",
+      "venue": "Tractor Tavern",
+      "cityName": "Seattle",
+      "description": "复古乡村与西部摇滚；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/jenny-dont-and-the-spurs-tractor-tavern-20261230",
+      "ticketUrl": "https://app.opendate.io/e/jenny-don-t-the-spurs-w-jesco-payne-the-pain-killers-december-30-2026-781377?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "复古乡村与西部摇滚"
+      ],
+      "song": {
+        "title": "Fire on the Ridge",
+        "url": "https://open.spotify.com/search/Jenny%20Don't%20and%20the%20Spurs%20Fire%20on%20the%20Ridge"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Jenny Don't and the Spurs 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-jm6-kw-studios",
+      "city": "vancouver",
+      "category": "music",
+      "title": "JM6",
+      "titleZh": "JM6",
+      "venue": "KW Studios",
+      "cityName": "Vancouver",
+      "description": "独立爵士六重奏",
+      "sourceUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "ticketUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "sourceName": "公开日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "独立爵士六重奏"
+      ],
+      "price": "CAD 17.89",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/JM6"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "vancouver-music-kosma-busheikin-trio-flamingo-room",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Kosma Busheikin Trio",
+      "titleZh": "Kosma Busheikin Trio",
+      "venue": "Flamingo Room",
+      "cityName": "Vancouver",
+      "description": "爵士三重奏",
+      "sourceUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "ticketUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "sourceName": "公开日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "19:30"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士三重奏"
+      ],
+      "price": "CAD 6",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Kosma%20Busheikin%20Trio"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-old-coast-sunset-tavern",
+      "city": "seattle",
+      "category": "music",
+      "title": "Old Coast",
+      "titleZh": "Old Coast",
+      "venue": "Sunset Tavern",
+      "cityName": "Seattle",
+      "description": "Ballard 独立乐队；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/old-coast-sunset-tavern-20261230",
+      "ticketUrl": "https://link.dice.fm/L4cc2e3701d2?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Ballard 独立乐队"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Old%20Coast"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Old Coast 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-rob-hamilton-quartet-la-fabrique-st-george",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Rob Hamilton Quartet",
+      "titleZh": "Rob Hamilton Quartet",
+      "venue": "La Fabrique St-George",
+      "cityName": "Vancouver",
+      "description": "爵士四重奏",
+      "sourceUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "ticketUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "sourceName": "公开日历",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "times": [
+            "18:30"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士四重奏"
+      ],
+      "price": "免费",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Rob%20Hamilton%20Quartet"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "vancouver-music-andrew-rayel-harbour-event-centre",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Andrew Rayel",
+      "titleZh": "Andrew Rayel",
+      "venue": "Harbour Event Centre",
+      "cityName": "Vancouver",
+      "description": "Trance 电子舞曲",
+      "sourceUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "ticketUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "sourceName": "公开日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "22:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Trance 电子舞曲"
+      ],
+      "song": {
+        "title": "Find Your Harmony",
+        "url": "https://open.spotify.com/search/Andrew%20Rayel%20Find%20Your%20Harmony"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "vancouver-music-billy-dixon-frankie-s-jazz-club",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Billy Dixon",
+      "titleZh": "Billy Dixon",
+      "venue": "Frankie's Jazz Club",
+      "cityName": "Vancouver",
+      "description": "爵士与灵魂乐跨年",
+      "sourceUrl": "https://artisthere.ca/vancouver/live-music-tonight",
+      "ticketUrl": "https://artisthere.ca/vancouver/live-music-tonight",
+      "sourceName": "公开日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士与灵魂乐跨年"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Billy%20Dixon"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-craig-baker-the-bake-s-place-all-stars-bake-s-place",
+      "city": "seattle",
+      "category": "music",
+      "title": "Craig Baker & the Bake’s Place All-Stars",
+      "titleZh": "Craig Baker & the Bake’s Place All-Stars",
+      "venue": "Bake’s Place",
+      "cityName": "Bellevue",
+      "description": "经典摇滚及热门歌曲",
+      "sourceUrl": "https://explore-sammamish.org/posts/sammamish-entertainment-week-dec-28-jan-3-new-years-eve-music-lights-to-jan-3-pendulum-opens",
+      "ticketUrl": "https://explore-sammamish.org/posts/sammamish-entertainment-week-dec-28-jan-3-new-years-eve-music-lights-to-jan-3-pendulum-opens",
+      "sourceName": "公开日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "22:30"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "经典摇滚及热门歌曲"
+      ],
+      "price": "USD 165",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Craig%20Baker%20%26%20the%20Bake%E2%80%99s%20Place%20All-Stars"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-darelle-holden-sextet-bake-s-place",
+      "city": "seattle",
+      "category": "music",
+      "title": "Darelle Holden Sextet",
+      "titleZh": "Darelle Holden Sextet",
+      "venue": "Bake’s Place",
+      "cityName": "Bellevue",
+      "description": "爵士／灵魂乐",
+      "sourceUrl": "https://explore-sammamish.org/posts/sammamish-entertainment-week-dec-28-jan-3-new-years-eve-music-lights-to-jan-3-pendulum-opens",
+      "ticketUrl": "https://explore-sammamish.org/posts/sammamish-entertainment-week-dec-28-jan-3-new-years-eve-music-lights-to-jan-3-pendulum-opens",
+      "sourceName": "公开日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士／灵魂乐"
+      ],
+      "price": "USD 145",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Darelle%20Holden%20Sextet"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "vancouver-music-dawn-pemberton-narai-dawn-guilt-co",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Dawn Pemberton & NaRai Dawn",
+      "titleZh": "Dawn Pemberton & NaRai Dawn",
+      "venue": "Guilt & Co",
+      "cityName": "Vancouver",
+      "description": "Funk、灵魂乐，四段跨年现场",
+      "sourceUrl": "https://mirucity.com/shows/nye-w-dawn-pemberton-narai-dawn-7f23f3",
+      "ticketUrl": "https://mirucity.com/shows/nye-w-dawn-pemberton-narai-dawn-7f23f3",
+      "sourceName": "公开日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Funk、灵魂乐，四段跨年现场"
+      ],
+      "price": "CAD 35",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Dawn%20Pemberton%20%26%20NaRai%20Dawn"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-dj-prashant-el-corazon",
+      "city": "seattle",
+      "category": "music",
+      "title": "DJ Prashant",
+      "titleZh": "DJ Prashant",
+      "venue": "El Corazon",
+      "cityName": "Seattle",
+      "description": "跨年 DJ；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/dj-prashant-el-corazon-20261231",
+      "ticketUrl": "https://app.opendate.io/e/new-year-s-eve-bollywood-dance-party-w-dj-prashant-friends-december-31-2026-806102?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "跨年 DJ"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/DJ%20Prashant"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "DJ Prashant 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-fortune-sound-nye-2027-fortune-sound-club",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Fortune Sound NYE 2027",
+      "titleZh": "Fortune Sound NYE 2027",
+      "venue": "Fortune Sound Club",
+      "cityName": "Vancouver",
+      "description": "夜店 DJ 跨年",
+      "sourceUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "ticketUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "sourceName": "公开日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "夜店 DJ 跨年"
+      ],
+      "price": "CAD 30",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Fortune%20Sound%20NYE%202027"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "vancouver-music-gd-bc-the-american",
+      "city": "vancouver",
+      "category": "music",
+      "title": "GD/BC",
+      "titleZh": "GD/BC",
+      "venue": "The American",
+      "cityName": "Vancouver",
+      "description": "跨年现场；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/gdbc-the-american-20261231",
+      "ticketUrl": "https://www.eventbrite.ca/e/gdbc-new-years-eve-2027-the-american-in-vancouver-bc-tickets-2005109337003?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&utm_source=wsa&aff=ebdsshwebmobile",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "20:30"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "跨年现场"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/GD%2FBC"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2026/11/gdbc-8211-the-american-8211-20261231-1480x832.jpg",
+      "imageAlt": "GD/BC 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-ilan-bluestone-the-shop",
+      "city": "seattle",
+      "category": "music",
+      "title": "Ilan Bluestone",
+      "titleZh": "Ilan Bluestone",
+      "venue": "The Shop",
+      "cityName": "Seattle",
+      "description": "旋律 trance；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/ilan-bluestone-the-shop-20261231",
+      "ticketUrl": "https://link.dice.fm/L48d157b5fc9?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "旋律 trance"
+      ],
+      "song": {
+        "title": "Spheres",
+        "url": "https://open.spotify.com/search/Ilan%20Bluestone%20Spheres"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2023/01/ilan-bluestone-1480x832.png",
+      "imageAlt": "Ilan Bluestone 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-leif-totusek-fiddler-s-inn",
+      "city": "seattle",
+      "category": "music",
+      "title": "Leif Totusek",
+      "titleZh": "Leif Totusek",
+      "venue": "Fiddler’s Inn",
+      "cityName": "Seattle",
+      "description": "爵士和非洲节奏吉他；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/leif-totusek-fiddlers-inn-20261231",
+      "ticketUrl": "https://www.eventbrite.com/o/leif-totusek-17433888900",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士和非洲节奏吉他"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Leif%20Totusek"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2026/12/leif-totusek-8211-fiddler8217s-inn-8211-20261231-1480x832.jpg",
+      "imageAlt": "Leif Totusek 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-lindstrom-and-the-limit-conor-byrne-pub",
+      "city": "seattle",
+      "category": "music",
+      "title": "Lindstrom and The Limit",
+      "titleZh": "Lindstrom and The Limit",
+      "venue": "Conor Byrne Pub",
+      "cityName": "Seattle",
+      "description": "Ballard 酒吧乐队；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/lindstrom-and-the-limit-conor-byrne-pub-20261231",
+      "ticketUrl": "https://app.opendate.io/e/new-years-eve-with-lindstrom-and-the-limit-sugar-bones-december-31-2026-804799?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Ballard 酒吧乐队"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Lindstrom%20and%20The%20Limit"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Lindstrom and The Limit 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-stage-lucy-darling-s-new-year-s-extravaganza-neptune-theatre",
+      "city": "seattle",
+      "category": "stage",
+      "title": "Lucy Darling's New Year's Extravaganza",
+      "titleZh": "露西·达琳跨年奇幻秀",
+      "venue": "Neptune Theatre",
+      "cityName": "Seattle",
+      "description": "魔术、喜剧与现场互动相结合的舞台节目。",
+      "sourceUrl": "https://www.ticketmaster.com/lucy-darlings-new-years-extravaganza-seattle-washington-12-31-2026/event/0F006545E5A6C2F4",
+      "ticketUrl": "https://www.ticketmaster.com/lucy-darlings-new-years-extravaganza-seattle-washington-12-31-2026/event/0F006545E5A6C2F4",
+      "sourceName": "Ticketmaster",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "19:30",
+            "22:30"
+          ]
+        }
+      ],
+      "type": "舞台综艺／魔术",
+      "image": "https://s1.ticketm.net/dam/a/d57/67242117-b8d7-4335-aea2-c2a20dcebd57_SOURCE",
+      "verification": "非传统话剧，作为舞台演出附录。"
+    },
+    {
+      "id": "seattle-arthouse-moulin-rouge-new-year-s-eve-sing-along-siff-cinema-uptown",
+      "city": "seattle",
+      "category": "arthouse",
+      "title": "Moulin Rouge! New Year’s Eve Sing-along",
+      "titleZh": "红磨坊！跨年合唱场",
+      "venue": "SIFF Cinema Uptown",
+      "cityName": "Seattle",
+      "description": "巴兹·鲁赫曼音乐电影的跨年观众同唱特别场。",
+      "sourceUrl": "https://seattleindie.club/theaters/siff-uptown/",
+      "ticketUrl": "https://www.siff.net/cinema",
+      "sourceName": "SIFF",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "18:00"
+          ]
+        }
+      ],
+      "type": "独立／艺术电影"
+    },
+    {
+      "id": "seattle-music-nite-wave-nectar-lounge",
+      "city": "seattle",
+      "category": "music",
+      "title": "Nite Wave",
+      "titleZh": "Nite Wave",
+      "venue": "Nectar Lounge",
+      "cityName": "Seattle",
+      "description": "80年代新浪潮致敬；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/nite-wave-nectar-lounge-20261231",
+      "ticketUrl": "https://www.tixr.com/groups/nectarlounge/events/back-to-the-80s-new-year-s-eve-party-featuring-nite-wave-209746?utm_campaign=jambase&utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "80年代新浪潮致敬"
+      ],
+      "song": {
+        "title": "Just Can't Get Enough",
+        "url": "https://open.spotify.com/search/Depeche%20Mode%20Just%20Can't%20Get%20Enough"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Nite Wave 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-red-gate-arts-society-new-year-s-eve-red-gate-arts-society",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Red Gate Arts Society New Year's Eve",
+      "titleZh": "Red Gate Arts Society New Year's Eve",
+      "venue": "Red Gate Arts Society",
+      "cityName": "Vancouver",
+      "description": "独立 DJ 与电子音乐，多位艺人",
+      "sourceUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "ticketUrl": "https://www.quockerwodger.ca/shows?venue=guilt-company",
+      "sourceName": "公开日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "独立 DJ 与电子音乐，多位艺人"
+      ],
+      "price": "CAD 25–35",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Red%20Gate%20Arts%20Society%20New%20Year's%20Eve"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-slander-wamu-theater",
+      "city": "seattle",
+      "category": "music",
+      "title": "SLANDER",
+      "titleZh": "SLANDER",
+      "venue": "WAMU Theater",
+      "cityName": "Seattle",
+      "description": "旋律低音电子舞曲；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/slander-wamu-theater-20261231",
+      "ticketUrl": "https://www.ticketmaster.com/insomniac-presents-slander-seattle-nye-18-seattle-washington-12-31-2026/event/0F006555A420A9DE?CAMEFROM=CFC_INSOMNIAC_OTHER_JAMBASE_SLANDERWAMU",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "旋律低音电子舞曲"
+      ],
+      "song": {
+        "title": "Love Is Gone",
+        "url": "https://open.spotify.com/search/SLANDER%20Love%20Is%20Gone"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2025/04/slander-1480x832.png",
+      "imageAlt": "SLANDER 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-slow-jam-sundays-commodore-ballroom",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Slow Jam Sundays",
+      "titleZh": "Slow Jam Sundays",
+      "venue": "Commodore Ballroom",
+      "cityName": "Vancouver",
+      "description": "R&B／慢摇跨年",
+      "sourceUrl": "https://www.ticketmaster.ca/commodore-ballroom-tickets-vancouver/venue/339138",
+      "ticketUrl": "https://www.ticketmaster.ca/commodore-ballroom-tickets-vancouver/venue/339138",
+      "sourceName": "公开日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "R&B／慢摇跨年"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Slow%20Jam%20Sundays"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-smokey-brights-tractor-tavern",
+      "city": "seattle",
+      "category": "music",
+      "title": "Smokey Brights",
+      "titleZh": "Smokey Brights",
+      "venue": "Tractor Tavern",
+      "cityName": "Seattle",
+      "description": "西雅图独立摇滚；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/smokey-brights-tractor-tavern-20261231",
+      "ticketUrl": "https://app.opendate.io/e/artist-home-s-13th-annual-nye-bash-december-31-2026-797017?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "西雅图独立摇滚"
+      ],
+      "song": {
+        "title": "Save Us Sarah",
+        "url": "https://open.spotify.com/search/Smokey%20Brights%20Save%20Us%20Sarah"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Smokey Brights 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-stetson-heat-seeker-sunset-tavern",
+      "city": "seattle",
+      "category": "music",
+      "title": "Stetson Heat Seeker",
+      "titleZh": "Stetson Heat Seeker",
+      "venue": "Sunset Tavern",
+      "cityName": "Seattle",
+      "description": "小场跨年音乐；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/stetson-heat-seeker-sunset-tavern-20261231",
+      "ticketUrl": "https://link.dice.fm/s1b150307bfa?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "21:30"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "小场跨年音乐"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Stetson%20Heat%20Seeker"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Stetson Heat Seeker 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-the-glitch-mob-substation",
+      "city": "seattle",
+      "category": "music",
+      "title": "The Glitch Mob",
+      "titleZh": "The Glitch Mob",
+      "venue": "Substation",
+      "cityName": "Seattle",
+      "description": "电子音乐与重低音；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/the-glitch-mob-substation-20261231",
+      "ticketUrl": "https://www.eventbrite.com/e/1984823079260?aff=ebdijbjambase&utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "电子音乐与重低音"
+      ],
+      "song": {
+        "title": "We Can Make the World Stop",
+        "url": "https://open.spotify.com/search/The%20Glitch%20Mob%20We%20Can%20Make%20the%20World%20Stop"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2023/05/the-glitch-mob-1480x832.png",
+      "imageAlt": "The Glitch Mob 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-the-tom-cats-provence-marinaside",
+      "city": "vancouver",
+      "category": "music",
+      "title": "The Tom Cats",
+      "titleZh": "The Tom Cats",
+      "venue": "Provence Marinaside",
+      "cityName": "Vancouver",
+      "description": "爵士 live",
+      "sourceUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "ticketUrl": "https://www.rhythmchanges.ca/gig-list-vancouver/",
+      "sourceName": "公开日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "18:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士 live"
+      ],
+      "price": "免费",
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/The%20Tom%20Cats"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-music-tiger-penis-belltown-yacht-club",
+      "city": "seattle",
+      "category": "music",
+      "title": "Tiger Penis",
+      "titleZh": "Tiger Penis",
+      "venue": "Belltown Yacht Club",
+      "cityName": "Seattle",
+      "description": "地下音乐现场；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/tiger-penis-belltown-yacht-club-20261231",
+      "ticketUrl": "https://app.opendate.io/e/new-year-s-eve-party-with-tiger-penis-john-honda-december-31-2026-816734?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "22:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "地下音乐现场"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Tiger%20Penis"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Tiger Penis 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-zookraught-add-a-ball",
+      "city": "seattle",
+      "category": "music",
+      "title": "Zookraught",
+      "titleZh": "Zookraught",
+      "venue": "Add-A-Ball",
+      "cityName": "Seattle",
+      "description": "地下朋克与实验摇滚；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/zookraught-add-a-ball-20261231",
+      "ticketUrl": "https://tickets.venuepilot.com/e/zookraught-new-years-eve-show-2026-12-31-add-a-ball-amusements-seattle-93c42b?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "地下朋克与实验摇滚"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Zookraught"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Zookraught 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-alan-fitzpatrick-massive",
+      "city": "seattle",
+      "category": "music",
+      "title": "Alan Fitzpatrick",
+      "titleZh": "Alan Fitzpatrick",
+      "venue": "MASSIVE",
+      "cityName": "Seattle",
+      "description": "英国 techno DJ；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/alan-fitzpatrick-massive-20270101",
+      "ticketUrl": "https://www.tixr.com/groups/massive/events/day-1-a-hard-reset-alan-fitzpatrick-uk--219697?utm_campaign=jambase&utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "times": [
+            "22:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "英国 techno DJ"
+      ],
+      "song": {
+        "title": "We Do What We Want",
+        "url": "https://open.spotify.com/search/Alan%20Fitzpatrick%20We%20Do%20What%20We%20Want"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2017/02/alan-fitzpatrick-alan-fitzpatrick-968a1354-5dc1-4113-9f49-1bf67084db91_246331_RETINA_LANDSCAPE_16_9-1480x832.jpg",
+      "imageAlt": "Alan Fitzpatrick 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-fisher-wamu-theater",
+      "city": "seattle",
+      "category": "music",
+      "title": "FISHER",
+      "titleZh": "FISHER",
+      "venue": "WAMU Theater",
+      "cityName": "Seattle",
+      "description": "Tech house 大型电子舞曲；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/fisher-wamu-theater-20270101",
+      "ticketUrl": "https://www.ticketmaster.com/insomniac-presents-fisher-18-seattle-washington-01-01-2027/event/0F0065559F599F04?CAMEFROM=CFC_INSOMNIAC_OTHER_JAMBASE_FISHER-WAMU",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Tech house 大型电子舞曲"
+      ],
+      "song": {
+        "title": "Losing It",
+        "url": "https://open.spotify.com/search/FISHER%20Losing%20It"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2023/08/fisher-1480x832.png",
+      "imageAlt": "FISHER 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-high-on-fire-showbox-at-the-market",
+      "city": "seattle",
+      "category": "music",
+      "title": "High on Fire",
+      "titleZh": "High on Fire",
+      "venue": "Showbox at the Market",
+      "cityName": "Seattle",
+      "description": "重型金属三人组；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/high-on-fire-showbox-at-the-market-20270101",
+      "ticketUrl": "https://www.axs.com/events/1612168/high-on-fire-tickets?cid=usaffjambase&utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "重型金属三人组"
+      ],
+      "song": {
+        "title": "Electric Messiah",
+        "url": "https://open.spotify.com/search/High%20on%20Fire%20Electric%20Messiah"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2019/10/high-on-fire-ticketmaster-ram-1480x832.jpg",
+      "imageAlt": "High on Fire 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-lady-faith-substation",
+      "city": "seattle",
+      "category": "music",
+      "title": "Lady Faith",
+      "titleZh": "Lady Faith",
+      "venue": "Substation",
+      "cityName": "Seattle",
+      "description": "Hardstyle 电子音乐；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/lady-faith-substation-20270101",
+      "ticketUrl": "https://www.eventbrite.com/e/2003028405882?aff=ebdijbjambase&utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Hardstyle 电子音乐"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Lady%20Faith"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Lady Faith 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-thievery-corporation-commodore-ballroom",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Thievery Corporation",
+      "titleZh": "Thievery Corporation",
+      "venue": "Commodore Ballroom",
+      "cityName": "Vancouver",
+      "description": "Trip-hop、dub、世界音乐；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/thievery-corporation-commodore-ballroom-20270101",
+      "ticketUrl": "https://www.ticketmaster.ca/thievery-corporation-vancouver-british-columbia-01-01-2027/event/1100655CC8369AFE",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "times": [
+            "19:00"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Trip-hop、dub、世界音乐"
+      ],
+      "song": {
+        "title": "Lebanese Blonde",
+        "url": "https://open.spotify.com/search/Thievery%20Corporation%20Lebanese%20Blonde"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2015/06/thievery-corporation-press-2025-1480x832.jpg",
+      "imageAlt": "Thievery Corporation 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-stage-come-from-away-everett-performing-arts-center",
+      "city": "seattle",
+      "category": "stage",
+      "title": "Come From Away",
+      "titleZh": "来自远方",
+      "venue": "Everett Performing Arts Center",
+      "cityName": "Everett",
+      "description": "讲述航班迫降加拿大纽芬兰小镇后陌生人与居民互助的音乐剧。",
+      "sourceUrl": "https://villagetheatre.org/VTPresents",
+      "ticketUrl": "https://villagetheatre.org/VTPresents",
+      "sourceName": "公开日历",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "dates": [],
+      "type": "音乐剧",
+      "verification": "已确认制作演出日期范围；具体当日演出时刻及是否有休演日请核对购票日历。"
+    },
+    {
+      "id": "seattle-music-conjurer-substation",
+      "city": "seattle",
+      "category": "music",
+      "title": "Conjurer",
+      "titleZh": "Conjurer",
+      "venue": "Substation",
+      "cityName": "Seattle",
+      "description": "英国极端金属；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/conjurer-substation-20270102",
+      "ticketUrl": "https://www.eventbrite.com/e/2003672736091?aff=ebdijbjambase&utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "英国极端金属"
+      ],
+      "song": {
+        "title": "Hollow",
+        "url": "https://open.spotify.com/search/Conjurer%20Hollow"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Conjurer 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-creatura-tractor-tavern",
+      "city": "seattle",
+      "category": "music",
+      "title": "Creatura",
+      "titleZh": "Creatura",
+      "venue": "Tractor Tavern",
+      "cityName": "Seattle",
+      "description": "独立音乐现场；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/creatura-tractor-tavern-20270102",
+      "ticketUrl": "https://app.opendate.io/e/punktuals-x-creatura-x-green-river-thrillers-january-02-2027-806616?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "独立音乐现场"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Creatura"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Creatura 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-goose-vargis-hidden-hall",
+      "city": "seattle",
+      "category": "music",
+      "title": "Goose Vargis",
+      "titleZh": "Goose Vargis",
+      "venue": "Hidden Hall",
+      "cityName": "Seattle",
+      "description": "独立场馆现场；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/goose-vargis-hidden-hall-20270102",
+      "ticketUrl": "https://www.tixr.com/groups/hiddenhall/events/goose-vargis-with-pachinko-royale-grand-arson-213218?utm_campaign=jambase&utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "times": [
+            "19:30"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "独立场馆现场"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Goose%20Vargis"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Goose Vargis 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-horse-meat-disco-massive",
+      "city": "seattle",
+      "category": "music",
+      "title": "Horse Meat Disco",
+      "titleZh": "Horse Meat Disco",
+      "venue": "MASSIVE",
+      "cityName": "Seattle",
+      "description": "伦敦 disco DJ；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/horse-meat-disco-massive-20270102",
+      "ticketUrl": "https://www.tixr.com/groups/bottomforty/events/horse-meat-disco-1-02-27-at-massive-202302?utm_campaign=jambase&utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "times": [
+            "22:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "伦敦 disco DJ"
+      ],
+      "song": {
+        "title": "Love If You Need It",
+        "url": "https://open.spotify.com/search/Horse%20Meat%20Disco%20Love%20If%20You%20Need%20It"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Horse Meat Disco 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-jkyl-hyde-showbox-at-the-market",
+      "city": "seattle",
+      "category": "music",
+      "title": "Jkyl & Hyde",
+      "titleZh": "Jkyl & Hyde",
+      "venue": "Showbox at the Market",
+      "cityName": "Seattle",
+      "description": "Dubstep；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/jkyl-hyde-showbox-at-the-market-20270102",
+      "ticketUrl": "https://www.axs.com/events/1601658/jkyl-hyde-tickets?cid=usaffjambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Dubstep"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Jkyl%20%26%20Hyde"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2024/09/jkyl-038-hyde-1480x832.png",
+      "imageAlt": "Jkyl & Hyde 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-nora-brown-fremont-abbey-arts-center",
+      "city": "seattle",
+      "category": "music",
+      "title": "Nora Brown",
+      "titleZh": "诺拉·布朗",
+      "venue": "Fremont Abbey Arts Center",
+      "cityName": "Seattle",
+      "description": "阿巴拉契亚传统班卓琴；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/nora-brown-fremont-abbey-arts-center-20270102",
+      "ticketUrl": "https://events.humanitix.com/27-1-2-norabrown?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "times": [
+            "19:30"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "阿巴拉契亚传统班卓琴"
+      ],
+      "song": {
+        "title": "Little Satchel",
+        "url": "https://open.spotify.com/search/Nora%20Brown%20Little%20Satchel"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Nora Brown 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-of-the-trees-the-shop",
+      "city": "seattle",
+      "category": "music",
+      "title": "Of The Trees",
+      "titleZh": "Of The Trees",
+      "venue": "The Shop",
+      "cityName": "Seattle",
+      "description": "实验低音电子音乐；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/of-the-trees-the-shop-20270102",
+      "ticketUrl": "https://link.dice.fm/Dc72b7b00cb3?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "times": [
+            "21:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "实验低音电子音乐"
+      ],
+      "song": {
+        "title": "Everglade March",
+        "url": "https://open.spotify.com/search/Of%20The%20Trees%20Everglade%20March"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Of The Trees 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-the-bridge-city-sinners-the-pearl",
+      "city": "vancouver",
+      "category": "music",
+      "title": "The Bridge City Sinners",
+      "titleZh": "The Bridge City Sinners",
+      "venue": "The Pearl",
+      "cityName": "Vancouver",
+      "description": "民谣朋克与暗黑 Americana；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/the-bridge-city-sinners-the-pearl-20270102",
+      "ticketUrl": "https://www.ticketmaster.ca/the-bridge-city-sinners-vancouver-british-columbia-01-02-2027/event/1100652AB6998719?utm_content=hotevent",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "times": [
+            "19:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "民谣朋克与暗黑 Americana"
+      ],
+      "song": {
+        "title": "Through and Through",
+        "url": "https://open.spotify.com/search/The%20Bridge%20City%20Sinners%20Through%20and%20Through"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "The Bridge City Sinners 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "seattle-music-bad-wallpaper-sunset-tavern",
+      "city": "seattle",
+      "category": "music",
+      "title": "Bad Wallpaper",
+      "titleZh": "Bad Wallpaper",
+      "venue": "Sunset Tavern",
+      "cityName": "Seattle",
+      "description": "小型独立场馆演出；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/bad-wallpaper-sunset-tavern-20270103",
+      "ticketUrl": "https://link.dice.fm/Mda2f4d62ee9?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "小型独立场馆演出"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Bad%20Wallpaper"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
+      "imageAlt": "Bad Wallpaper 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
+    },
+    {
+      "id": "vancouver-music-jillian-lebeck-trio-vancouver",
+      "city": "vancouver",
+      "category": "music",
+      "title": "Jillian Lebeck Trio",
+      "titleZh": "Jillian Lebeck Trio",
+      "venue": "Vancouver",
+      "cityName": "Vancouver",
+      "description": "爵士三重奏",
+      "sourceUrl": "https://howdidimissthat.com/vancouver/jazz",
+      "ticketUrl": "https://howdidimissthat.com/vancouver/jazz",
+      "sourceName": "公开日历",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "times": [
+            "18:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "爵士三重奏"
+      ],
+      "song": {
+        "title": "艺人作品（未核实代表曲）",
+        "url": "https://open.spotify.com/search/Jillian%20Lebeck%20Trio"
+      },
+      "verification": "独立演出日历；开门、票价及具体场地请以主办方为准。"
+    },
+    {
+      "id": "seattle-arthouse-only-angels-have-wings-the-beacon",
+      "city": "seattle",
+      "category": "arthouse",
+      "title": "Only Angels Have Wings",
+      "titleZh": "唯有天使生双翼",
+      "venue": "The Beacon",
+      "cityName": "Seattle",
+      "description": "霍华德·霍克斯执导的航空冒险经典。",
+      "sourceUrl": "https://www.thebeacon.film/",
+      "ticketUrl": "https://www.thebeacon.film/",
+      "sourceName": "The Beacon 官网",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "times": []
+        }
+      ],
+      "type": "独立／艺术电影",
+      "verification": "已核实放映日期，具体时间请点官网。"
+    },
+    {
+      "id": "seattle-music-riley-downing-tractor-tavern",
+      "city": "seattle",
+      "category": "music",
+      "title": "Riley Downing",
+      "titleZh": "莱利·唐宁",
+      "venue": "Tractor Tavern",
+      "cityName": "Seattle",
+      "description": "Roots 与乡村摇滚；具体阵容及开门时间请查看购票页。",
+      "sourceUrl": "https://www.jambase.com/show/riley-downing-tractor-tavern-20270103",
+      "ticketUrl": "https://app.opendate.io/e/riley-downing-january-03-2027-778486?utm_source=jambase",
+      "sourceName": "JamBase 演出日历",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "times": [
+            "20:00"
+          ]
+        }
+      ],
+      "type": "现场音乐",
+      "tags": [
+        "Roots 与乡村摇滚"
+      ],
+      "song": {
+        "title": "I'm Not Ready",
+        "url": "https://open.spotify.com/search/Riley%20Downing%20I'm%20Not%20Ready"
+      },
+      "image": "https://www.jambase.com/wp-content/uploads/2026/06/riley-downing-press-june-2026-1480x832.jpg",
+      "imageAlt": "Riley Downing 艺人照片",
+      "verification": "公开演出列表，开演或开门时间以票务页为准。"
     }
   ]
 }
