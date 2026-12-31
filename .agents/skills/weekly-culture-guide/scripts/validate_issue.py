@@ -27,7 +27,50 @@ def valid_url(value, https_only=False):
     except ValueError:
         return False
 
-def validate(issue):
+TICKET_LINKS = {"official-event", "authorized-event", "official-venue", "authorized-venue"}
+TICKET_STATUSES = TICKET_LINKS | {"unverified", "not-required", "venue-selection"}
+DISCOVERY_DOMAINS = {"kinocalendar.com", "bigscreen.com", "cinemaclock.com", "tribute.ca", "tributemovies.com", "frontrowcentre.com", "jambase.com", "songkick.com", "bandsintown.com", "seattle-noiz.com", "quockerwodger.ca", "rhythmchanges.ca", "cinematlas.net", "vancouverplays.com", "vpl.ca", "seattleindie.club", "howdidimissthat.com", "seattlemag.com", "artisthere.ca", "mirucity.com", "explore-sammamish.org"}
+def nonempty(value):
+    return isinstance(value, str) and bool(value.strip())
+
+def discovery_url(value):
+    if not valid_url(value):
+        return False
+    hostname = urlsplit(value).hostname.lower()
+    return any(hostname == d or hostname.endswith("." + d) for d in DISCOVERY_DOMAINS)
+
+def check_ticket(item, prefix, grouped, strict, errors, warnings, stats):
+    status = item.get("ticketStatus")
+    url = item.get("ticketUrl")
+    if not status and not strict:
+        stats["legacy"] += 1
+        if url and discovery_url(url):
+            warnings.append(prefix + ": legacy ticketUrl points to discovery site")
+        return
+    if status not in TICKET_STATUSES:
+        errors.append(prefix + ": missing/invalid ticketStatus")
+        return
+    if grouped:
+        if status != "venue-selection" or url:
+            errors.append(prefix + ": grouped movie must have venue-selection and no top-level ticketUrl")
+        return
+    if status == "venue-selection":
+        errors.append(prefix + ": venue-selection requires venue rows")
+        return
+    stats[status] += 1
+    if status in TICKET_LINKS:
+        if not valid_url(url, True) or discovery_url(url):
+            errors.append(prefix + ": verified ticketUrl must be HTTPS, not a discovery/blog URL")
+        if not valid_url(item.get("ticketEvidence"), True) or not date(item.get("ticketCheckedAt")):
+            errors.append(prefix + ": verified ticket link requires ticketEvidence and ticketCheckedAt")
+    elif url:
+        errors.append(prefix + ": unavailable/unverified ticket must omit ticketUrl")
+    elif not nonempty(item.get("ticketNote")):
+        errors.append(prefix + ": unavailable/unverified ticket requires ticketNote")
+    if item.get("referenceUrl") and not valid_url(item["referenceUrl"]):
+        errors.append(prefix + ": invalid referenceUrl")
+
+def validate(issue, strict=False):
     errors, warnings = [], []
     if not isinstance(issue, dict):
         return ["root must be an object"], warnings, {}
@@ -46,6 +89,8 @@ def validate(issue):
         return errors + ["events must be a list"], warnings, {}
     counts, ids, films = collections.Counter(), set(), collections.defaultdict(set)
     photo_count = song_count = unknown_times = 0
+    ticket_stats = collections.Counter()
+    image_stats = collections.Counter()
     for i, e in enumerate(events):
         p = f"event[{i}]"
         if not isinstance(e, dict):
@@ -69,14 +114,68 @@ def validate(issue):
         s, t = date(e.get("start")), date(e.get("end", e.get("start")))
         if not s or not t or s > t or (start and end and not (start <= s <= t <= end)):
             errors.append(f"{p}: invalid date range")
-        for f in ("sourceUrl", "ticketUrl"):
-            if not valid_url(e.get(f)):
-                errors.append(f"{p}: invalid {f}")
+        if not valid_url(e.get("sourceUrl")):
+            errors.append(f"{p}: invalid sourceUrl")
+        venues = e.get("venues", [])
+        if not isinstance(venues, list):
+            errors.append(f"{p}: venues must be a list")
+            venues = []
+        check_ticket(e, p, bool(venues), strict, errors, warnings, ticket_stats)
+        venue_names = set()
+        for vi, v in enumerate(venues):
+            vp = f"{p}.venues[{vi}]"
+            if not isinstance(v, dict):
+                errors.append(vp + ": venue must be an object")
+                continue
+            for field in ("name", "cityName"):
+                if not nonempty(v.get(field)):
+                    errors.append(f"{vp}: missing {field}")
+            if v.get("name") in venue_names:
+                errors.append(vp + ": duplicate venue")
+            venue_names.add(v.get("name"))
+            if not valid_url(v.get("sourceUrl")):
+                errors.append(vp + ": invalid sourceUrl")
+            check_ticket(v, vp, False, strict, errors, warnings, ticket_stats)
+            vd = v.get("dates")
+            if not isinstance(vd, list) or not vd:
+                errors.append(vp + ": list actual dates, not generic schedule")
+                continue
+            vseen = set()
+            for di, d in enumerate(vd):
+                dp = f"{vp}.dates[{di}]"
+                if not isinstance(d, dict):
+                    errors.append(dp + ": invalid date entry")
+                    continue
+                day = date(d.get("date"))
+                if not day or (s and t and not s <= day <= t) or day in vseen:
+                    errors.append(dp + ": invalid or duplicate screening date")
+                vseen.add(day)
+                times = d.get("times")
+                if not isinstance(times, list) or any(not nonempty(x) for x in times):
+                    errors.append(dp + ": invalid times")
+                if d.get("ticketUrl") or d.get("ticketStatus"):
+                    check_ticket(d, dp, False, strict, errors, warnings, ticket_stats)
+        image_status = e.get("imageStatus")
+        if image_status is None and not strict:
+            image_status = "legacy" if e.get("image") else "missing"
+        if image_status not in ("verified", "missing", "legacy") or (strict and image_status == "legacy"):
+            errors.append(f"{p}: missing/invalid imageStatus; legacy not allowed in strict mode")
+        else:
+            image_stats[image_status] += 1
         if e.get("image"):
             if not valid_url(e["image"], True):
                 errors.append(f"{p}: image must use HTTPS")
             else:
                 photo_count += 1
+        if image_status == "verified":
+            if not valid_url(e.get("image"), True) or not valid_url(e.get("imageSourceUrl"), True) or not nonempty(e.get("imageAlt")):
+                errors.append(f"{p}: verified image requires image, imageSourceUrl and imageAlt")
+        if image_status == "missing" and (e.get("image") or ((strict or e.get("imageStatus")) and not nonempty(e.get("imageNote")))):
+            errors.append(f"{p}: missing image must omit image and explain imageNote")
+        if image_status == "missing":
+            warnings.append(f"{p} {e.get('title')}: missing image")
+        if e.get("ticketStatus") == "unverified":
+            warnings.append(f"{p} {e.get('title')}: unverified ticket")
         song = e.get("song")
         if song:
             if not isinstance(song, dict) or not isinstance(song.get("title"), str) or not valid_url(song.get("url")):
@@ -103,6 +202,8 @@ def validate(issue):
                 errors.append(f"{p}: invalid times")
             elif not times:
                 unknown_times += 1
+            if d.get("ticketUrl") or d.get("ticketStatus"):
+                check_ticket(d, f"{p}.dates[{d.get('date')}]", False, strict, errors, warnings, ticket_stats)
     matrix = coverage.get("matrix")
     if isinstance(matrix, list):
         represented = set()
@@ -130,17 +231,18 @@ def validate(issue):
         warnings.append("some music cards lack a specific representative song")
     if unknown_times:
         warnings.append(f"{unknown_times} date/range entries have no specific times; disclose")
-    stats = {"cards": len(events), "counts": {f"{r}/{c}": counts[r,c] for r,c in sorted(LANES)}, "unique_film_titles": {r: len(films[r]) for r in REGIONS}, "image_urls": photo_count, "specific_song_links": song_count}
+    stats = {"cards": len(events), "counts": {f"{r}/{c}": counts[r,c] for r,c in sorted(LANES)}, "unique_film_titles": {r: len(films[r]) for r in REGIONS}, "image_urls": photo_count, "image_status": dict(image_stats), "ticket_status": dict(ticket_stats), "specific_song_links": song_count}
     return errors, warnings, stats
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("issue")
+    parser.add_argument("--strict", action="store_true", help="Require new issue ticket and image provenance fields")
     args = parser.parse_args()
     try:
         with open(args.issue, encoding="utf-8") as f:
             issue = json.load(f)
-        errors, warnings, stats = validate(issue)
+        errors, warnings, stats = validate(issue, strict=args.strict)
     except (OSError, ValueError, TypeError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
